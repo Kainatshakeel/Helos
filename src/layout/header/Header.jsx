@@ -37,7 +37,7 @@ const Header = () => {
         />
       </div>
      
-        <div className=''><RiUserFill  />Sign in</div>
+        <div className='signin-icon'><RiUserFill  />Sign in</div>
        
 <IoIosSettings /> <GoBell />
         {/* <img className='pic' src={image} /> */}

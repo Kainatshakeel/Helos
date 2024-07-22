@@ -34,10 +34,7 @@ background-color:  rgba(113, 128, 150, 1);
   .ant-input-prefix{
       color: rgba(113, 128, 150, 1)
   }
-  .pic{
-      height: 50px;
-      width: 50px !important;
-  }
+  
   .notify{
       color: rgba(113, 128, 150, 1);
       
@@ -60,6 +57,13 @@ background-color:  rgba(113, 128, 150, 1);
   margin-right: 2rem;
   // margin-top: 1rem;
   // margin-bottom: 1rem;
+  }
+  .signin-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
   }
   
   :where(.css-dev-only-do-not-override-1uq9j6g).ant-input-affix-wrapper >input.ant-input, :where(.css-dev-only-do-not-override-1uq9j6g).ant-input-affix-wrapper >textarea.ant-input {

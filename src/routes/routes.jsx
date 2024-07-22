@@ -10,7 +10,7 @@ const router = createBrowserRouter([
         <Home />
       </AppLayout>
     ),
-  },
+  }, 
 ]);
-
+ 
 export default router;

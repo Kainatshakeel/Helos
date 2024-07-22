@@ -141,20 +141,54 @@
   font-size: 16px;
   color: #ffffff;
   width: 4rem;
+
 }
 .side-box1{
   display: flex;
-justify-content: center;
+// justify-content: center;
 align-items: center;
+margin-left: 2rem;
 margin-top: 8rem;
-gap:1rem
+gap:1rem;
+margin-bottom: 3rem;
+}
+.admin-text{
+  font-family: Inter;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  border-radius: 24px;
+  background-color: rgba(6, 83, 175, 1);
+  padding: 3px 8px;
 }
 
-
-
-
-
-
+.card-img{
+  font-size: 1rem; /* Adjust size as needed */
+  border-radius: 14px;
+  background-color:#ffffff;
+margin-top: 2rem;
+  padding: 0.6rem; /* Adjust padding to fit the rectangle */
+  margin: 0.2rem; /* Adjust margin as needed */
+}
+.side-box2{
+  display: flex;
+  justify-content: center;
+}
+.sidebar-card{
+  
+  width: 200px;
+  margin-bottom: 3rem;
+}
+.card-content{
+  color: #ffffff;
+}
+:where(.css-dev-only-do-not-override-1uq9j6g).ant-card .ant-card-head{
+  border-bottom: none;
+}
+.doc-button{
+  border-radius: 12px;
+  background: linear-gradient(74% #060B28, 71% #0A0E23);
+  
+}
 @media (max-width: 768px) {
   #sidebar {
     width: 300px;
