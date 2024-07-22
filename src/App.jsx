@@ -33,31 +33,22 @@
 // }
 
 // export default App
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 // import Home from './pages/home/Home';
 
-import AppLayout from './layout/Layout';
+import AppLayout from "./layout/Layout";
 // import Admins from './pages/admins/Admins';
 // import Users from './pages/users/Users';
 // import Requesters from './pages/requesters/Requesters';
+import router from "./routes/routes";
+
+import { RouterProvider } from "react-router-dom";
 function App() {
   return (
     <>
-     <Router>
-
-<AppLayout>
-
-  <Routes>
-  {/* <Route path="/" element={<Home />} />
-  <Route path="/admins" element={<Admins />} />
-  <Route path="/users" element={<Users />} />
-  <Route path="/requesters" element={<Requesters />} /> */}
-
-  </Routes>
-
-</AppLayout>
-
-     </Router>
+      {/* <AppLayout> */}
+      <RouterProvider router={router} />
+      {/* </AppLayout> */}
     </>
   );
 }
