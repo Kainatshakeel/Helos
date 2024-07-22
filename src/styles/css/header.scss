@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .main-header {
+    position: fixed;
+    top: 0;
+    right: 0;
+   /* left:200px; */
+
+    height: 64px;
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    z-index: 1000; 
+  }
+  .search{
+   
+      margin-left: 1rem;
+      width: 200px;
+      border-radius: 15px;
+    border-color: rgba(226, 232, 240, 0.3);
+      padding: 1rem 0;
+  }
+  .ant-input-affix-wrapper{
+    box-shadow: none;
+      border-color:  rgba(113, 128, 150, 1);
+background-color:  rgba(113, 128, 150, 1);
+  }
+  .ant-input-prefix{
+      color: rgba(113, 128, 150, 1)
+  }
+  .pic{
+      height: 50px;
+      width: 50px !important;
+  }
+  .notify{
+      color: rgba(113, 128, 150, 1);
+      
+  padding-top: 1rem;
+  font-size: 12px;
+  font-weight: 400;
+  }
+  
+  .right-icons{
+    color: rgba(113, 128, 150, 1);
+      
+    padding-top: 1rem;
+    font-size: 12px;
+    font-weight: 400;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      align-items: center;
+
+  margin-right: 2rem;
+  // margin-top: 1rem;
+  // margin-bottom: 1rem;
+  }
+  
+  :where(.css-dev-only-do-not-override-1uq9j6g).ant-input-affix-wrapper >input.ant-input, :where(.css-dev-only-do-not-override-1uq9j6g).ant-input-affix-wrapper >textarea.ant-input {
+    font-size: inherit;
+    border: none;
+    border-radius: 0;
+    outline: none;
+    background: transparent;
+     color: rgba(113, 128, 150, 1); 
+}
+   
+  .menu-icon {
+    display: none; /* Hide by default */
+  }
+  
+  .sidebar-modal .ant-modal-content {
+    padding: 0;
+  
+  }
+  
+  .sidebar-modal .ant-modal-body {
+    padding: 0;
+  }
+  :where(.css-dev-only-do-not-override-3rel02).ant-modal-root .ant-modal-wrap {
+    position: fixed;
+    inset: 1px;
+    z-index: 1000;
+   
+    outline: 0;
+    -webkit-overflow-scrolling: touch;
+  }
+  :where(.css-dev-only-do-not-override-3rel02).ant-modal .ant-modal-close {
+    position: absolute;
+    top: 12px;
+    inset-inline-end: unset;
+    z-index: 1010;
+    padding: 0;
+    color: rgba(0, 0, 0, 0.45);
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    background: transparent;
+    border-radius: 4px;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    transition: color 0.2s, background-color 0.2s;}
+  .ant-modal{
+    top:-10px;
+    left:100px
+  }
+  
+  
+  .ant-modal {
+    top: 0 !important;
+    left: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+   height:100%
+  }
+  .ant-modal-content {
+    border-radius: 0 !important;
+    height: 100%;
+  }
+  
+  .ant-modal-body {
+    height: 100%;
+    padding: 0;
+  }
+  
+  .custom-input .ant-input {
+    padding: 0.5rem;
+    border-radius: 20px;
+   background-color: rgba(113, 128, 150, 1)
+  }
+  
+  
+  :where(.css-3rel02).ant-input-outlined:hover {
+    border-color:#2A3472;
+  
+  }
+  :where(.css-3rel02).ant-input-outlined:active {
+    border-color:#2A3472;
+ 
+  }
+  @media (max-width: 768px) {
+    .menu-icon {
+      display: block; 
+      margin-left: 1.5rem;
+    }
+    .main-header{
+      width:100%;
+      left: 0;
+    }
+  
+    .sidebar-layout {
+      display: none; 
+    }
+  
+    .main-header {
+      justify-content: space-between;
+    }
+  }
+  
