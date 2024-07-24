@@ -1,13 +1,13 @@
 import { createBrowserRouter } from "react-router-dom";
-import Home from "../pages/home/Home";
 import AppLayout from "../layout/Layout";
+import Dashboard from "../pages/home/Dashboard";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: (
       <AppLayout>
-        <Home />
+        <Dashboard />
       </AppLayout>
     ),
   }, 

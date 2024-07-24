@@ -1,7 +1,7 @@
 import { Layout } from "antd";
 import Header from "./header/Header";
 import Sidebar from "./sidebar/Sidebar";
-import "../../src/styles/css/dashboard.scss";
+import "../../src/styles/css/layout.scss";
 
 const { Content } = Layout;
 
