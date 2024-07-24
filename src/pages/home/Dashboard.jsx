@@ -3,9 +3,10 @@ import "../../styles/css/dashboard.scss";
 import { FaGlobe } from "react-icons/fa";
 import { FaMoneyBillWave } from "react-icons/fa6";
 import { FaFileAlt } from "react-icons/fa";
-
+import helo from '../../assets/images/helos.png'
 import { FaArrowRight } from "react-icons/fa";
 import { Flex, Progress } from "antd";
+import { HiDotsHorizontal } from "react-icons/hi";
 
 import { Switch } from "antd";
 const Dashboard = () => {
@@ -50,7 +51,7 @@ const Dashboard = () => {
   const cardContent5 = (
     <div className="card-content3">
       <div>
-        {" "}
+       
         <p className="comp-name">Company Name</p>
         <p className="glad">Glad to see you again!</p>
       </div>
@@ -63,18 +64,19 @@ const Dashboard = () => {
   );
 
   const subcard = (
-    <div className="card-content3">
+    <div className="card-content5">
       <div className="head">
-        <p className="glad">0%</p>
-        <p className="glad">100%</p>
-      </div>
-      <p className="glad"></p>
-      <div className="glad1">
-        {" "}
-        <p></p>
-        <FaArrowRight />
-      </div>
+        <div className="glad">0%</div>
+        <div className="mid">
+          <p className="subcard-percent">95%</p>
+    <p className="complete">Almost Complete</p>
     </div>
+        <div className="glad">100%</div>
+      </div>
+      
+       
+      </div>
+    
   );
 
   const cardContent6 = (
@@ -83,10 +85,10 @@ const Dashboard = () => {
 
       <div className="finish">
         {" "}
-        <p>Tap to Explore</p>
+        <p>Finish Setup</p>
         <FaArrowRight />
       </div>
-      <Flex gap="small" wrap>
+      <div className="progress-wrapper">
       <svg width="0" height="0">
         <defs>
           <linearGradient id="linearGradient" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -94,7 +96,8 @@ const Dashboard = () => {
             <stop offset="100%" style={{ stopColor: 'rgba(0, 117, 255, 0)', stopOpacity: 1 }} />
           </linearGradient>
         </defs>
-      </svg><Progress
+      </svg>
+      <Progress
         type="dashboard"
         strokeColor="url(#linearGradient)"
         percent={95}
@@ -102,15 +105,74 @@ const Dashboard = () => {
         strokeWidth={10}
         className="progress"
       />
-      </Flex>
+      <img src={helo} alt="Center Image" className="center-image" />
       <CardComponent
         title={""}
-        className={"card1"}
+        className={"subcard"}
         color={"rgba(6, 11, 40, 0.74)"}
         height={80}
         content={subcard}
       />
     </div>
+ 
+    </div>
+
+  );
+
+  const scanscard=(
+<div className="scan">
+  200
+</div>
+  );
+  
+  const alertscard=(
+    
+    <div className="scan">
+      100
+    </div>
+      );
+  const cardContent7 = (
+    <div className="card-content7">
+     
+       <div className="talent" > <p className="status">Talents Protection Status</p>
+       <div className="dot-container" ><div className="nav-icon"> <HiDotsHorizontal className="dots"/></div></div></div>
+        <div className="maincard">
+        <div className="card-content7-1">
+        <CardComponent
+        title={"Scans"}
+        className={"scans"}
+        color={"rgba(6, 11, 40, 0.74)"}
+        height={80}
+        content={scanscard}
+      />
+      <CardComponent
+        title={"Alerts"}
+        className={"alerts"}
+        color={"rgba(6, 11, 40, 0.74)"}
+        height={80}
+        content={alertscard}
+      /></div>
+      <div className="progress-wrap">
+      <svg width="0" height="0">
+        <defs>
+          <linearGradient id="linearGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style={{ stopColor: 'rgba(0, 117, 255, 1)', stopOpacity: 1 }} />
+            <stop offset="100%" style={{ stopColor: 'rgba(0, 117, 255, 0)', stopOpacity: 1 }} />
+          </linearGradient>
+        </defs>
+      </svg>
+      <Progress
+        type="dashboard"
+        strokeColor="url(#linearGradient)"
+        percent={95}
+        gapDegree={120}
+        strokeWidth={10}
+        className="progress-wr"
+      />
+      <div className="center-text" /></div></div> 
+      </div>
+      
+    
   );
 
   return (
@@ -161,12 +223,13 @@ const Dashboard = () => {
           content={cardContent6}
         />
         <CardComponent
-          title={"Coming Soon"}
+          title={""}
           className={"card4"}
           color={"#071436"}
           height={300}
-          content={cardContent4}
+          content={cardContent7}
         />
+
       </div>
     </div>
   );

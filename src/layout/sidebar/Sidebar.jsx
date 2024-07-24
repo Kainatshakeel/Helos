@@ -5,7 +5,7 @@ import image1 from '../../assets/images/Rectangle 1.png';
 import { sidebarItems } from '../../libs/sidebar/generateMenuItems.jsx';
 import CardComponent from '../../components/card/CardComponent.jsx';
 import iconimg from '../../assets/icons/IONIcon/H/help/circle.png'
-
+import {IconContext} from 'react-icons'
 const Sidebar = () => {
   const cardContent = (
     <div className='card-content'>
@@ -16,6 +16,7 @@ const Sidebar = () => {
   );
   
   return (
+    <IconContext.Provider value={{color:"rgba(6, 83, 175, 1)"}}>
     <div id="sidebar" className="d-flex flex-column gradient-background">
       <div className="sidebar-header">
         <img className="logo" src={logo} alt="Logo" />
@@ -45,6 +46,7 @@ const Sidebar = () => {
       <div className='side-box2'>
       <CardComponent className={'sidebar-card'} title={<img src={iconimg} alt="Card Title" className='card-img'/>}  color="rgba(6, 83, 175, 1)"  content={cardContent}/></div>
     </div>
+    </IconContext.Provider>
   );
 };
 

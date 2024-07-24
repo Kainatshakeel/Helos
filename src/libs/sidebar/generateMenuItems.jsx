@@ -1,5 +1,7 @@
 import { IoHome } from "react-icons/io5";
 import { FaUser, FaCog, FaSignOutAlt } from 'react-icons/fa';
+import { FaFile } from "react-icons/fa";
+import { FaMoneyCheck } from "react-icons/fa6";
 
 
 
@@ -7,22 +9,22 @@ export const sidebarItems = [
     {
       name: "Dashboard",
       path: "/",
-      icon: <IoHome color="white"  />
+      icon: <IoHome/>
     },
     {
       name: "Talents",
       path: "/talents",
-      icon: <FaUser color="white" /> // Add appropriate icon here
+      icon: <FaUser /> // Add appropriate icon here
     },
     {
       name: "Reports",
       path: "/reports",
-      icon: <FaUser color="white" /> // Add appropriate icon here
+      icon: <FaFile /> // Add appropriate icon here
     },
     {
       name: "Billing",
       path: "/billing",
-      icon: <FaUser color="white" /> // Add appropriate icon here
+      icon: <FaMoneyCheck /> // Add appropriate icon here
     },
     {
       type: "heading",
@@ -31,16 +33,16 @@ export const sidebarItems = [
     {
       name: "Profile",
       path: "/profile",
-      icon: <FaUser color="white" /> // Add appropriate icon here
+      icon: <FaUser /> // Add appropriate icon here
     },
     {
       name: "Settings",
       path: "/settings",
-      icon: <FaCog color="white" />
+      icon: <FaCog />
     },
     {
       name: "Logout",
       path: "/logout",
-      icon: <FaSignOutAlt color="white" />
+      icon: <FaSignOutAlt />
     },
   ];
