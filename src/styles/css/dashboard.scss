@@ -2,10 +2,13 @@
 @import 'variables.scss';
 .dashboard{
   margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 .home-cards{
   display: flex;
-  padding-top: 2rem;
+  padding-top: 1.5rem;
   margin-left: 1.5rem;
   margin-right: 1.5rem;
   gap: 1rem;
@@ -14,7 +17,15 @@
   // background: linear-gradient(74deg, #060B26 74%, #1A1F37 50%);
 
 }
-.home-cards .ant-card .ant-card-head {
+.home-cards2{
+  display: flex;
+
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+  gap: 1rem;
+  justify-content: space-between;}
+
+.dashboard .ant-card .ant-card-head {
   
   justify-content:space-between ;
   min-height: 0; 
@@ -24,7 +35,7 @@
   
 
 }
-.home-cards .ant-card .ant-card-body {
+.dashboard .ant-card .ant-card-body {
   padding: 0;
   padding-left: 24px;
   // font-weight: 600;
@@ -53,9 +64,7 @@ font-weight: 700;
   text-align: center;
 }
 .card-content2{
-  color: #ffffff;
-  font-size: 18px;
-  font-weight: 700;
+  @include cardslargetext ();
   display: flex;
   justify-content:space-between;
   // align-items: center;
@@ -181,52 +190,105 @@ display: flex;
 flex-direction: column;
 gap: 3px;
 text-align: center;
-}
-.progress-wrapper {
+}.progress-wrapper {
   position: relative;
   display: inline-block;
+  
+ 
+   
+  
 }
 
-.progress-wrapper .center-image {
+.progress-wrapper .progress-container {
+  position: relative;
+  z-index: 0; /* Ensure the progress indicator is behind the image */
+}
+
+.pro-image {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 50px; /* Adjust the size as needed */
-  height: 50px; /* Adjust the size as needed */
-  z-index: 1;
+  width: 48px; 
+  height: 48px; 
+  border-radius: 50%;
+  background-color: rgba(22, 129, 255, 1);
+  border: none; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1; 
 }
-.subcard{
-  margin-right: 0 !important;
-  width: 100%;
+
+.center-image {
+  width: 35px; 
+  height: 30px; 
+ 
+}
+
+
+.subcard {
+  position: relative;
+  z-index: 2; /* Ensure the card overlaps the progress indicator */
+  margin-top: -70px; /* Adjust this value to control the overlap */
+  width: 93% !important;
+ 
+}
+.scans{
+  width: 150px;
+}
+.alerts{
+  width: 150px;
 }
 .scan{
   color: #ffffff;
 }
 .card-content7-1{
+  
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-justify-content: space-between;
+gap: 1rem;
 }
 .maincard{
   display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
 }
 .progress-wrap {
   position: relative;
   display: inline-block;
 }
-.progress-wrap .center-text {
-  // position: absolute;
-  // top: 50%;
-  // left: 50%;
-  // transform: translate(-50%, -50%);
-  
-  // z-index: 1;
-  text-align: center;
-}
-.progress .ant-progress-text {
+
+ 
+.progress-wr .ant-progress-text {
   display: none !important;
+}
+
+.progress-container {
+  position: relative; /* Add this to make the container the reference point */
+  transform: rotate(60deg);
+}
+
+.center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+ 
+}
+.safety{
+  @include cardsmediumtext();
+}
+.total{
+  @include cardsmediumtext();
+}
+.prog-indicator{
+  font-family:  Jakarta Display;
+  font-weight:700;
+  font-size: 50px;
+  line-height:50px;
+  color: #ffffff;
 }
 .talent{
   display: flex;
@@ -237,6 +299,7 @@ margin-top: 1rem;
 }
 .dots{
   color: rgba(22, 129, 255, 1);
+  
 }
 .status{
   
@@ -244,4 +307,11 @@ margin-top: 1rem;
   font-weight: 700;
   font-family: Inter;
   font-size: 18px;
+}
+.areaChart{
+ margin-left: 1.5rem; 
+}
+.home-charts{
+  display: flex;
+  gap: 1rem;
 }

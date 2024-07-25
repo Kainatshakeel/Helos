@@ -2,5 +2,18 @@
     color: rgba(160, 174, 192, 1);
     font-weight: 400;
     font-size: 12px;
+    font-family: Inter;
 
+}
+@mixin cardslargetext() {
+    color:#ffffff;
+    font-weight: 700;
+    font-size: 18px;
+
+}
+@mixin cardsmediumtext(){
+    color: rgba(160, 174, 192, 1);
+    font-weight: 400;
+    font-size: 14px;
+    font-family: Inter; 
 }

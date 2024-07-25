@@ -4,7 +4,7 @@
 
 #sidebar {
   background-color: transparent;
-  width: 250px;
+  width: 220px;
   height: 100%;
   position: fixed;
   top: 4px;
@@ -175,7 +175,8 @@ margin-bottom: 3rem;
 }
 .sidebar-card{
   
-  width: 200px;
+  width: 100%;
+  margin:1rem;
   margin-bottom: 3rem;
 }
 .card-content{
@@ -185,17 +186,18 @@ margin-bottom: 3rem;
   border-bottom: none;
 }
 .doc-button {
+  width:100%;
   border-radius: 12px;
   background: linear-gradient(74deg, #060B28 0%, #0A0E23 100%);
  margin-top: .2rem;
-  padding: 5px 20px;
+  padding: 5px 8px;
   border: none; 
   cursor: pointer; 
 }
 
 @media (max-width: 768px) {
   #sidebar {
-    width: 300px;
+    width: 220px;
   }
   
   .menu-icon {

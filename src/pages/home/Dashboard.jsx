@@ -9,6 +9,8 @@ import { Flex, Progress } from "antd";
 import { HiDotsHorizontal } from "react-icons/hi";
 
 import { Switch } from "antd";
+import AreaChart from "../../components/areaChart";
+import BarChart from "../../components/barChart";
 const Dashboard = () => {
   const onChange = (checked) => {
     console.log(`switch to ${checked}`);
@@ -88,34 +90,39 @@ const Dashboard = () => {
         <p>Finish Setup</p>
         <FaArrowRight />
       </div>
+      
       <div className="progress-wrapper">
-      <svg width="0" height="0">
-        <defs>
-          <linearGradient id="linearGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" style={{ stopColor: 'rgba(0, 117, 255, 1)', stopOpacity: 1 }} />
-            <stop offset="100%" style={{ stopColor: 'rgba(0, 117, 255, 0)', stopOpacity: 1 }} />
-          </linearGradient>
-        </defs>
-      </svg>
-      <Progress
-        type="dashboard"
-        strokeColor="url(#linearGradient)"
-        percent={95}
-        gapDegree={120}
-        strokeWidth={10}
-        className="progress"
-      />
-      <img src={helo} alt="Center Image" className="center-image" />
-      <CardComponent
-        title={""}
-        className={"subcard"}
-        color={"rgba(6, 11, 40, 0.74)"}
-        height={80}
-        content={subcard}
-      />
+  <svg width="0" height="0">
+    <defs>
+      <linearGradient id="linearGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style={{ stopColor: 'rgba(0, 117, 255, 1)', stopOpacity: 1 }} />
+        <stop offset="100%" style={{ stopColor: 'rgba(0, 117, 255, 0)', stopOpacity: 1 }} />
+      </linearGradient>
+    </defs>
+  </svg>
+  <div className="progress-container">
+  <Progress
+    type="dashboard"
+    strokeColor="url(#linearGradient1)"
+    percent={95}
+    gapDegree={120}
+    gapPosition="right"
+    strokeWidth={7}
+    width={220}
+    className="progress"
+  /></div></div>
+ <div className="pro-image"> <img src={helo} alt="Center Image" className="center-image" /></div>
+  <div><CardComponent
+    title={""}
+    className={"subcard"}
+    color={"rgba(6, 11, 40, 0.74)"}
+    height={80}
+    content={subcard}
+  /></div>
+
     </div>
  
-    </div>
+    
 
   );
 
@@ -131,50 +138,75 @@ const Dashboard = () => {
       100
     </div>
       );
-  const cardContent7 = (
-    <div className="card-content7">
-     
-       <div className="talent" > <p className="status">Talents Protection Status</p>
-       <div className="dot-container" ><div className="nav-icon"> <HiDotsHorizontal className="dots"/></div></div></div>
-        <div className="maincard">
-        <div className="card-content7-1">
-        <CardComponent
-        title={"Scans"}
-        className={"scans"}
-        color={"rgba(6, 11, 40, 0.74)"}
-        height={80}
-        content={scanscard}
-      />
-      <CardComponent
-        title={"Alerts"}
-        className={"alerts"}
-        color={"rgba(6, 11, 40, 0.74)"}
-        height={80}
-        content={alertscard}
-      /></div>
-      <div className="progress-wrap">
-      <svg width="0" height="0">
-        <defs>
-          <linearGradient id="linearGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" style={{ stopColor: 'rgba(0, 117, 255, 1)', stopOpacity: 1 }} />
-            <stop offset="100%" style={{ stopColor: 'rgba(0, 117, 255, 0)', stopOpacity: 1 }} />
-          </linearGradient>
-        </defs>
-      </svg>
-      <Progress
-        type="dashboard"
-        strokeColor="url(#linearGradient)"
-        percent={95}
-        gapDegree={120}
-        strokeWidth={10}
-        className="progress-wr"
-      />
-      <div className="center-text" /></div></div> 
-      </div>
-      
+      const cardContent7 = (
+        <div className="card-content7">
+          <div className="talent">
+            <p className="status">Talents Protection Status</p>
+            <div className="dot-container">
+              <div className="nav-icon">
+                <HiDotsHorizontal className="dots" />
+              </div>
+            </div>
+          </div>
+          <div className="maincard">
+            <div className="card-content7-1">
+              <CardComponent
+                title={"Scans"}
+                className={"scans"}
+                color={"rgba(6, 11, 40, 0.74)"}
+                height={80}
+                content={scanscard}
+              />
+              <CardComponent
+                title={"Alerts"}
+                className={"alerts"}
+                color={"rgba(6, 11, 40, 0.74)"}
+                height={80}
+                content={alertscard}
+              />
+            </div>
+            <div className="prog">
+              <svg width="0" height="0">
+                <defs>
+                  <linearGradient id="linearGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style={{ stopColor: '#05CD99', stopOpacity: 1 }} />
+                    <stop offset="92.23%" style={{ stopColor: 'rgba(5, 205, 153, 0)', stopOpacity: 1 }} />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div className="progress-wrapper">
+              <div className="progress-container" >
+                <Progress
+                  type="dashboard"
+                  strokeColor="url(#linearGradient2)"
+                  percent={95}
+                  gapDegree={120}
+                  gapPosition="right"
+                  strokeWidth={7}
+                  width={140}
+                  className="progress-wr"
+                /> </div>
+                <div className="center-text">
+                  <p className="safety">Safety</p>
+                  <p className="prog-indicator">9.3</p>
+                  <p className="total">Total Score</p>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+      const areachart=(
+      <div className="areachart">
+      <h1 style={{ color: '#fff', textAlign: 'center' }}>Custom Area Chart</h1>
+        <AreaChart /></div>
+      )
+      const barchart=(
+        <div className="areachart">
+        <h1 style={{ color: '#fff', textAlign: 'center' }}>Custom Area Chart</h1>
+         <BarChart/></div>
+        )
     
-  );
-
   return (
     <div className="dashboard">
       <div className="home-cards">
@@ -207,30 +239,55 @@ const Dashboard = () => {
           content={cardContent4}
         />
       </div>
-      <div className="home-cards">
+      <div className="home-cards2">
         <CardComponent
           title={"Welcome back,"}
           className={"card2"}
           color={"#071436"}
-          height={300}
+          height={340}
           content={cardContent5}
         />
         <CardComponent
           title={""}
           className={"card3"}
           color={"#071436"}
-          height={300}
+          height={340}
           content={cardContent6}
         />
         <CardComponent
           title={""}
           className={"card4"}
           color={"#071436"}
-          height={300}
+          height={340}
           content={cardContent7}
         />
 
+
+
+
       </div>
+      <div className="home-charts">
+<div className="areaChart" style={{width:'60%'}}>
+<CardComponent
+          title={"" }
+          className={"car"}
+          color={"white"}
+          height={340}
+          content={areachart}
+        />
+</div>
+<div className="barchart" style={{width:'40%'}}>
+<CardComponent
+          title={"" }
+          className={"car"}
+          color={"white"}
+          height={340}
+          content={barchart}
+        />
+</div>
+</div>
+
+
     </div>
   );
 };
