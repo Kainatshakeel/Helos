@@ -10,7 +10,7 @@
   display: flex;
   padding-top: 1.5rem;
   margin-left: 1.5rem;
-  margin-right: 1.5rem;
+  margin-right: 1rem;
   gap: 1rem;
   justify-content: space-between;
   
@@ -21,7 +21,7 @@
   display: flex;
 
   margin-left: 1.5rem;
-  margin-right: 1.5rem;
+  margin-right: 1rem;
   gap: 1rem;
   justify-content: space-between;}
 
@@ -30,14 +30,14 @@
   justify-content:space-between ;
   min-height: 0; 
   padding-top: 1rem !important;
-   padding: 0 24px;
+   padding: 0 20px;
    @include cardsmalltext ();
   
 
 }
 .dashboard .ant-card .ant-card-body {
   padding: 0;
-  padding-left: 24px;
+  padding-left: 20px;
   // font-weight: 600;
   // font-size: $smalltext;
 
@@ -90,8 +90,41 @@ background-color: rgba(6, 83, 175, 1);
   font-size: 28px;
   font-weight: 700;
 font-family: Inter;}
+
+.card-containerimg {
+  position: relative;
+  height: 340px; /* or any height you need */
+  overflow: hidden; /* Ensures the image doesn’t overflow */
+}
+
+.card-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  // object-fit: cover; /* Ensures the image covers the card */
+  z-index: 1; /* Makes sure the image is behind the content */
+}
+
+.card-contentimg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white; /* or any color that contrasts with your image */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Adjust as needed */
+  padding: 16px; /* Adjust as needed */
+  z-index: 2; /* Makes sure the content is above the image */
+}
 .card2{
-  width:43%
+  width: 43%;
+  padding: 0 !important;
+  box-shadow: none;
+  border-radius: 15px;
 }
 .card3{
   width: 31%;
@@ -100,6 +133,7 @@ font-family: Inter;}
 .card4{
   width:36%
 }
+
 .card-content3{
   color: #ffffff;
   font-size: 18px;
@@ -314,4 +348,70 @@ margin-top: 1rem;
 .home-charts{
   display: flex;
   gap: 1rem;
+}
+.barchart{
+ 
+//  padding-top: 1rem;
+  margin-right: 1rem;
+}
+.bar{
+  border-radius: 20px;
+}
+
+.content{
+margin-top: 1.5rem;
+}
+.chartcontent{
+  
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+}
+.chartcon{
+  color: #01B574;
+  font-weight: 400;
+    font-size: 14px;
+    font-family: Inter; 
+}
+.last{
+  @include cardsmediumtext()
+  
+}
+.text{
+  @include cardsmediumtext()
+}
+.numb{
+  @include cardslargetext()
+}
+.socialicon{
+  font-size: 30px;
+font-weight: 600;
+  color: rgba(22, 129, 255, 1);
+}
+.social{
+  display: flex;
+}
+.line .ant-progress-text {
+  display: none !important;
+}
+.charticons{
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+.tweet{
+
+background: #ffffff;
+color:rgba(22, 129, 255, 1);
+// fill: rgba(22, 129, 255, 1);
+font-size: 1.5rem;
+margin-bottom: 11px;
+// 
+border: none !important;
+border-radius: 5px;
+}
+.scans{
+  margin-top: 1rem;
+  @include cardslargetext();
 }

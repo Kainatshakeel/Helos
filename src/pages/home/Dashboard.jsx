@@ -7,10 +7,15 @@ import helo from '../../assets/images/helos.png'
 import { FaArrowRight } from "react-icons/fa";
 import { Flex, Progress } from "antd";
 import { HiDotsHorizontal } from "react-icons/hi";
-
+import imageCard from '../../assets/images/card1.png'
 import { Switch } from "antd";
 import AreaChart from "../../components/areaChart";
 import BarChart from "../../components/barChart";
+import icon1 from '../../assets/images/Icon.png'
+import icon2 from '../../assets/images/Icon (2).png'
+import icon3 from '../../assets/images/Icon (3).png'
+import { FaSquareXTwitter } from "react-icons/fa6";
+
 const Dashboard = () => {
   const onChange = (checked) => {
     console.log(`switch to ${checked}`);
@@ -50,21 +55,28 @@ const Dashboard = () => {
     </div>
   );
 
-  const cardContent5 = (
-    <div className="card-content3">
-      <div>
-       
-        <p className="comp-name">Company Name</p>
-        <p className="glad">Glad to see you again!</p>
-      </div>
-      <div className="glad1">
-        {" "}
-        <p>Tap to Explore</p>
-        <FaArrowRight />
-      </div>
-    </div>
-  );
 
+
+  const cardContent5 = (
+    <>
+      <div className="card-wrapper">
+        <div className="card-image-container">
+          <img src={imageCard} className="card-image" alt="Card" />
+        </div>
+        <div className="card-contentimg">
+          <div>
+            <p className="comp-name">Company Name</p>
+            <p className="glad">Glad to see you again!</p>
+          </div>
+          <div className="glad1">
+            <p>Tap to Explore</p>
+            <FaArrowRight />
+          </div>
+        </div>
+      </div>
+    </>
+  );
+  
   const subcard = (
     <div className="card-content5">
       <div className="head">
@@ -198,13 +210,76 @@ const Dashboard = () => {
       );
       const areachart=(
       <div className="areachart">
-      <h1 style={{ color: '#fff', textAlign: 'center' }}>Custom Area Chart</h1>
-        <AreaChart /></div>
+      <h1 className="scans">Scans Overview</h1>
+        <AreaChart />
+       
+        </div>
       )
       const barchart=(
-        <div className="areachart">
-        <h1 style={{ color: '#fff', textAlign: 'center' }}>Custom Area Chart</h1>
-         <BarChart/></div>
+        <div className="barchart">
+      
+         <BarChart/> <div className="content">
+          <p className="chartcontent">Active Talents Platforms</p>
+          <p className="last"><span className="chartcon">(+23)</span> than last week</p>
+<div className="charticons">
+ <div className="insta"> <div className=""><img src={icon1}/><p className="text">Instagram</p></div><p className="numb">12,345</p>
+ <Flex
+    vertical
+    className="line"
+    gap="small"
+    style={{
+      width: 90,
+      
+    }}
+  >
+  
+    <Progress percent={50} size="small" status="active" strokeColor={'rgba(22, 129, 255, 1)'} trailColor="rgba(45, 46, 95, 1)" />
+  
+  </Flex></div>
+ <div className="youtube"><div> <img src={icon2}/><p className="text">Instagram</p></div><p className="numb">12,345</p>
+ <Flex
+    vertical
+    className="line"
+    gap="small"
+    style={{
+      width: 90,
+      
+    }}
+  >
+  
+    <Progress percent={50} size="small" status="active" strokeColor={'rgba(22, 129, 255, 1)'} trailColor="rgba(45, 46, 95, 1)" />
+  
+  </Flex></div>
+ <div className="facebook"> <div><img src={icon3}/><p className="text">Instagram</p></div><p className="numb">12,345</p>
+ <Flex
+    vertical
+    className="line"
+    gap="small"
+    style={{
+      width: 90,
+      
+    }}
+  >
+  
+    <Progress percent={50} size="small" status="active" strokeColor={'rgba(22, 129, 255, 1)'} trailColor="rgba(45, 46, 95, 1)" />
+  
+  </Flex></div>
+ <div className="twitter"> <div><div className="tbox"><FaSquareXTwitter className="tweet" /></div><p className="text">Instagram</p></div><p className="numb">12,345</p>
+ <Flex
+    vertical
+    className="line"
+    gap="small"
+    style={{
+      width: 90,
+      
+    }}
+  >
+  
+    <Progress percent={50} size="small" status="active" strokeColor={'rgba(22, 129, 255, 1)'} trailColor="rgba(45, 46, 95, 1)" />
+  
+  </Flex></div>
+</div>
+        </div></div>
         )
     
   return (
@@ -241,9 +316,9 @@ const Dashboard = () => {
       </div>
       <div className="home-cards2">
         <CardComponent
-          title={"Welcome back,"}
+          title={''}
           className={"card2"}
-          color={"#071436"}
+          // color={"#071436"}
           height={340}
           content={cardContent5}
         />
@@ -271,17 +346,17 @@ const Dashboard = () => {
 <CardComponent
           title={"" }
           className={"car"}
-          color={"white"}
-          height={340}
+          color={"#071436"}
+          height={400}
           content={areachart}
         />
 </div>
 <div className="barchart" style={{width:'40%'}}>
 <CardComponent
           title={"" }
-          className={"car"}
-          color={"white"}
-          height={340}
+          className={"bar"}
+          color={"#071436"}
+          height={400}
           content={barchart}
         />
 </div>

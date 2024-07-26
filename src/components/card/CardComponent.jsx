@@ -4,6 +4,7 @@ import { Card } from 'antd';
 const CardComponent = ({ title, color, content, className, height }) => {
   return (
     <div className={className}>
+      
       <Card
       size='small'
         title={title}

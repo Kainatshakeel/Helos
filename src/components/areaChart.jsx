@@ -1,100 +1,136 @@
-import React from 'react';
-import { Area } from '@ant-design/plots';
-
-const CustomAreaChart = () => {
-  const data = [
-    { month: 'Jan', value: 200, category: 'A' },
-    { month: 'Feb', value: 300, category: 'A' },
-    { month: 'Mar', value: 250, category: 'A' },
-    { month: 'Apr', value: 350, category: 'A' },
-    { month: 'May', value: 300, category: 'A' },
-    { month: 'Jun', value: 400, category: 'A' },
-    { month: 'Jul', value: 300, category: 'A' },
-    { month: 'Aug', value: 350, category: 'A' },
-    { month: 'Sep', value: 450, category: 'A' },
-    { month: 'Oct', value: 300, category: 'A' },
-    { month: 'Nov', value: 400, category: 'A' },
-    { month: 'Dec', value: 430, category: 'A' },
-
-    { month: 'Jan', value: 500, category: 'B' },
-    { month: 'Feb', value: 200, category: 'B' },
-    { month: 'Mar', value: 350, category: 'B' },
-    { month: 'Apr', value: 450, category: 'B' },
-    { month: 'May', value: 400, category: 'B' },
-    { month: 'Jun', value: 500, category: 'B' },
-    { month: 'Jul', value: 400, category: 'B' },
-    { month: 'Aug', value: 450, category: 'B' },
-    { month: 'Sep', value: 550, category: 'B' },
-    { month: 'Oct', value: 400, category: 'B' },
-    { month: 'Nov', value: 500, category: 'B' },
-    { month: 'Dec', value: 600, category: 'B' },
-  ];
-
-  const config = {
-    data,
-    xField: 'month',
-    yField: 'value',
-    seriesField: 'category',
-    smooth: true,
-    height: 280,
-    xAxis: {
-      label: {
-        style: {
-          fill: 'red', // Color for month names
-        },
-        autoHide: true,
-        autoRotate: false,
+import React, { useState } from 'react';
+import ReactApexChart from 'react-apexcharts';
+import '../styles/css/areachart.scss'
+const ApexChart = () => {
+  const [series] = useState([
+    {
+      name: 'Series 1',
+      data: [500, 250, 150, 300, 200, 100, 190, 400, 230, 190, 200, 90],
+      fill: {
+        type: 'gradient',
+        gradient: {
+          shade: 'light',
+          type: 'horizontal',
+          shadeIntensity: 1,
+          gradientToColors: ['#0075FF'],
+          inverseColors: false,
+          opacityFrom: 1,
+          opacityTo: 0,
+          stops: [0, 100]
+        }
+      }
+    },
+    {
+      name: 'Series 2',
+      data: [170, 200, 300, 400, 340, 500, 410, 300, 160, 390, 290, 100],
+      fill: {
+        type: 'gradient',
+        gradient: {
+          shade: 'light',
+          type: 'horizontal',
+          shadeIntensity: 1,
+          gradientToColors: ['#0075FF'],
+          inverseColors: false,
+          opacityFrom: 0.36,
+          opacityTo: 0,
+          stops: [0, 100]
+        }
+      }
+    }
+  ]);
+  
+  const [options] = useState({
+    chart: {
+      height: 150,
+      type: 'area',
+      toolbar: {
+        show: false
       },
-      title: {
-        style: {
-          fill: 'red', // Color for month axis title if present
-        },
+      zoom: {
+        enabled: false
       },
     },
-    yAxis: {
-      label: {
-        style: {
-          fill: 'yellow', // Color for value labels
+    dataLabels: {
+      enabled: false
+    },
+    stroke: {
+      curve: 'smooth',
+      width: [2, 2],
+      colors: ['#1681FF', '#1681FF']
+    },
+    colors: ['#1681FF', '#1681FF'],
+    xaxis: {
+      type: 'category',
+      categories: [
+        'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
+      ],
+      labels: {
+        formatter: function(value) {
+          return value;
         },
-        autoHide: true,
-        autoRotate: false,
+        style: {
+          colors: '#FFFFFF',
+          fontSize: '12px'
+        }
       },
-      title: {
-        style: {
-          fill: 'yellow', // Color for value axis title if present
-        },
+      axisBorder: {
+        show: false
+      },
+      axisTicks: {
+        show: false
       },
       grid: {
-        line: {
-          style: {
-            stroke: 'white',
-          },
+        borderColor: '#1681FF',
+        borderDashArray: 5
+      },
+    },
+    yaxis: {
+      min: 0,
+      max: 500,
+      tickAmount: 5,
+      labels: {
+        formatter: function(value) {
+          return value;
         },
+        style: {
+          colors: '#FFFFFF',
+          fontSize: '12px'
+        }
+      },
+      axisBorder: {
+        show: false
+      },
+      axisTicks: {
+        show: false
+      },
+      grid: {
+        borderColor: '#1681FF',
+        borderDashArray: 0 // Dashed grid lines for y-axis
       },
     },
     tooltip: {
-      showCrosshairs: true,
-      shared: true,
+      x: {
+        format: 'MMM'
+      },
     },
-    areaStyle: (item) => {
-      return item.category === 'A'
-        ? { fill: 'l(270) 0:rgba(0, 117, 255, 1) 1:rgba(0, 117, 255, 0)' }
-        : { fill: 'l(270) 0:rgba(22, 129, 255, 1) 1:rgba(22, 129, 255, 0)' };
+    legend: {
+      show: false
     },
-    line: {
-      size: 3,
-      style: (item) => ({
-        stroke: item.category === 'A' ? 'rgba(0, 117, 255, 1)' : 'rgba(22, 129, 255, 1)',
-        shadowColor: item.category === 'A' ? 'rgba(0, 117, 255, 1)' : 'rgba(22, 129, 255, 1)',
-        shadowBlur: 6,
-      }),
-    },
-    point: {
-      size: 0,
-    },
-  };
+    grid: {
+      borderColor: '#56577A',
+      strokeDashArray: 4,
+      
+    }
+  });
 
-  return <Area {...config} />;
+  return (
+    <div>
+      <div id="chart">
+        <ReactApexChart options={options} series={series} type="area" height={350} />
+      </div>
+      <div id="html-dist"></div>
+    </div>
+  );
 };
 
-export default CustomAreaChart;
+export default ApexChart;

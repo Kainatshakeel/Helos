@@ -1,49 +1,74 @@
-import React from 'react';
-import { Column } from '@ant-design/charts';
+import React, { useState } from 'react';
+import ReactApexChart from 'react-apexcharts';
+import '../styles/css/barchart.scss'; // Import the CSS file
 
-const BarChart = () => {
-  const data = [
-    { type: ' 1', value: 300 },
-    { type: ' 2', value: 120 },
-    { type: ' 3', value: 100 },
-    { type: ' 4', value: 450 },
-    { type: ' 5', value: 200 },
-    { type: ' 6', value: 400 },
-    { type: ' 7', value: 150 },
-  ];
+// Define the colors array
+const colors = ['#ffffff'];
 
-  const config = {
-    data,
-    xField: 'type',
-    yField: 'value',
-    height: 200,
-    columnWidthRatio: 0.1,  // Adjust as needed
-    color: '#FFFFFF',  // Set the color of the bars to white
-    label: false,
-    xAxis: {
-      label: null, // This hides the x-axis labels
-      line: null,
-      tickLine: null,  // Hide the tick lines if needed
-      title: null, // This hides the x-axis title if you have one
-    },
-    yAxis: {
-      label: {
-        style: { fill: '#FFFFFF' },  // Set the color of the y-axis labels to white
+const ApexChart = () => {
+  const [series] = useState([{ data: [21, 22, 10, 28, 16, 21, 13, 30] }]);
+  const [options] = useState({
+    chart: {
+      height: 150, // Set the height smaller
+      type: 'bar',
+      toolbar: {
+        show: false // Hide the toolbar and its icons
       },
-      grid: null,
-      min: 0,
-      max: 500,  // Adjust as needed based on your data
-      tickCount: 5,  // Adjust the number of ticks on the y-axis
+      events: {
+        click: (chart, w, e) => {
+          // console.log(chart, w, e)
+        }
+      }
     },
-    legend: false,
-    tooltip: false,
-    barStyle: {
-      radius: [4, 4, 0, 0],
+    colors: colors,
+    plotOptions: {
+      bar: {
+        columnWidth: '15%', // Adjust the width of the columns
+        distributed: true,
+        borderRadius: 4 // Set the border radius for rounded corners
+      }
     },
-  };
-  
+    dataLabels: {
+      enabled: false
+    },
+    legend: {
+      show: false
+    },
+    xaxis: {
+      axisBorder: {
+        show: false
+      },
 
-  return <Column {...config} />;
+      labels: {
+        show: false
+      },
+      axisTicks: {
+        show: false
+      },
+      grid: {
+        show: false // Remove x-axis grid lines
+      }
+    },
+    yaxis: {
+      grid: {
+        show: false // Remove y-axis grid lines
+      },
+      labels:{
+      style: {
+        colors: '#FFFFFF', // Set label color to white
+        fontSize: '12px' // Optional: Adjust font size
+      }}
+    },
+    grid: {
+      show: false // Remove general grid lines
+    }
+  });
+
+  return (
+    <div className="chart-container">
+      <ReactApexChart options={options} series={series} type="bar" height={150} />
+    </div>
+  );
 };
 
-export default BarChart;
+export default ApexChart;
