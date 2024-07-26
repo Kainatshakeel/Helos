@@ -211,6 +211,7 @@ const Dashboard = () => {
       const areachart=(
       <div className="areachart">
       <h1 className="scans">Scans Overview</h1>
+      <p className="last"><span className="chartcon">(+5) more</span> in 2024</p>
         <AreaChart />
        
         </div>
@@ -347,7 +348,7 @@ const Dashboard = () => {
           title={"" }
           className={"car"}
           color={"#071436"}
-          height={400}
+          height={430}
           content={areachart}
         />
 </div>
@@ -356,7 +357,7 @@ const Dashboard = () => {
           title={"" }
           className={"bar"}
           color={"#071436"}
-          height={400}
+          height={430}
           content={barchart}
         />
 </div>
