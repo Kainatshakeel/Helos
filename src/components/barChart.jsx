@@ -9,7 +9,7 @@ const ApexChart = () => {
   const [series] = useState([{ data: [21, 22, 10, 28, 16, 21, 13, 30] }]);
   const [options] = useState({
     chart: {
-      height: 150, // Set the height smaller
+      height: 180, // Set the height smaller
       type: 'bar',
       toolbar: {
         show: false // Hide the toolbar and its icons
@@ -66,7 +66,7 @@ const ApexChart = () => {
 
   return (
     <div className="chart-container">
-      <ReactApexChart options={options} series={series} type="bar" height={150} />
+      <ReactApexChart options={options} series={series} type="bar" height={180} />
     </div>
   );
 };

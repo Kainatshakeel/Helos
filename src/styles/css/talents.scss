@@ -1,0 +1,26 @@
+@import 'mixins.scss';
+@import 'variables.scss';
+.talents-container{
+    margin-top: 64px;
+    margin-left: 1rem;
+}
+.talents-heading{
+@include cardslargetext()
+}
+.add, .filter{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    @include cardsmediumwhite()
+}
+.talent-content{
+    display: flex;
+    gap: 5rem;
+    align-items: center;
+}
+.items{ 
+    display: flex;
+    align-items: center;
+    gap:2rem
+    
+}

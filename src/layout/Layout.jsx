@@ -2,6 +2,7 @@ import { Layout } from "antd";
 import Header from "./header/Header";
 import Sidebar from "./sidebar/Sidebar";
 import "../../src/styles/css/layout.scss";
+import Footer from "./footer/Footer";
 
 const { Content } = Layout;
 
@@ -30,6 +31,7 @@ const AppLayout = ({ children }) => {
             {/* Adjust margin to account for sidebar */}
             {children}
           </Content>
+          <Footer/>
         </Layout>
       </Layout>
     </div>

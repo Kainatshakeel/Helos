@@ -15,3 +15,77 @@
 
 :where(.css-dev-only-do-not-override-1uq9j6g).ant-switch.ant-switch-checked {
   background:rgba(118, 238, 89, 1)}
+  
+.table{
+  width: 100%;
+  
+  padding-right: 1rem;
+  padding-top: 1rem;
+  }
+  .tab-data{
+  
+  }
+  .table .ant-table-thead >tr>th {
+  background-color: #071436;
+  color: rgba(160, 174, 192, 1);
+  border-bottom: 1px solid rgba(160, 174, 192, 0.5);
+  }
+  :where(.css-dev-only-do-not-override-1uq9j6g).ant-table-wrapper .ant-table-thead >tr>th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before, :where(.css-dev-only-do-not-override-1uq9j6g).ant-table-wrapper .ant-table-thead >tr>td:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
+    background-color:#071436
+  }
+  .table .ant-table-thead >tr>td:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
+    background-color: #071436;
+  }
+  .table .ant-table-container table>thead>tr:first-child >*:first-child {
+    border-start-start-radius: 0 !important;
+   
+  }
+  .table .ant-table-container table>thead>tr:first-child >*:last-child {
+    border-start-end-radius: 0 !important;
+  }
+  .table .ant-pagination-item-link {
+      color:#ffffff
+     
+  }.table .ant-table-tbody > tr > td {
+    border-bottom: 1px solid rgba(160, 174, 192, 0.5); /* Adjust the alpha value to make it look thinner */
+  }
+  
+  .table .ant-table {
+    
+    background:#071436;
+  color: #ffffff;
+  }
+  .table .ant-pagination-item-active a {
+    color:#ffffff
+  }
+  .table .ant-pagination-item-active {
+    font-weight: 600;
+    background-color: inherit;
+    border-color:#ffffff
+  }
+
+.table .ant-table-tbody .ant-table-row >.ant-table-cell-row-hover {
+  background: rgb(11, 41, 74);
+}
+.editable-row .ant-form-item-explain {
+  position: absolute;
+  top: 100%;
+  font-size: 12px;
+}
+.table .ant-table.ant-table-bordered >.ant-table-container >.ant-table-summary >table >tfoot>tr>td {
+  border-inline-end: none;
+  border-inline-start: none;
+}
+.table .ant-table-wrapper .ant-table.ant-table-bordered >.ant-table-container >.ant-table-content >table >thead>tr>th{
+  border-inline-end: none;
+  border-inline-start: none;
+   
+}
+.table .ant-table-wrapper .ant-table.ant-table-bordered >.ant-table-container >.ant-table-content >table >tbody>tr>td{
+  border-inline-end: none;
+  border-inline-start: none;
+}
+.table .ant-table-wrapper .ant-table.ant-table-bordered >.ant-table-container {
+  border-inline-start:none;
+  border-top: none;
+}

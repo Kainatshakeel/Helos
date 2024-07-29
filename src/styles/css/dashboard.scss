@@ -54,6 +54,7 @@
 .percent{
   color: rgba(1, 181, 116, 1);
   font-size: 14px;
+  padding: 6px;
 font-weight: 700;
 
 }
@@ -67,13 +68,23 @@ font-weight: 700;
   @include cardslargetext ();
   display: flex;
   justify-content:space-between;
-  // align-items: center;
+  align-items: center;
   padding-right: 1rem;
+}
+.card-contenttop{
+  @include cardslargetext ();
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding-right: 1rem;
+  margin-top:1rem;}
 
+.heading-card{
+  @include cardsmalltext()
 }
 .percent2{
   color:rgba(227, 26, 26, 1);
-
+padding: 6px;
   font-size: 14px;
 font-weight: 700;
 }
@@ -398,6 +409,7 @@ font-weight: 600;
 .charticons{
   margin-top: 1.5rem;
   display: flex;
+  gap: 5px;
   justify-content: space-between;
 }
 .tweet{
@@ -414,4 +426,51 @@ border-radius: 5px;
 .scans{
   margin-top: 1rem;
   @include cardslargetext();
+}
+.social-flex{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+
+.last-rep{
+  display: flex;
+  gap: 5px;
+ 
+  align-items: center;
+  @include cardsmediumtext()
+}
+.tablecard{
+  margin-left: 1.5rem;
+}
+.table-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 1rem;
+}
+.last-cards{
+display: flex;
+gap: 1rem;
+margin-left: 1.5rem;
+margin-right: 1rem;
+}
+.alert{
+  margin-top: 2rem;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+}
+.time{
+  padding-left: 2.6rem;
+  color: rgba(160, 174, 192, 1);
+}
+.bell{
+  color: rgba(22, 129, 255, 1);
 }
