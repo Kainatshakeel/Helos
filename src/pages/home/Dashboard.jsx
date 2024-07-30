@@ -26,7 +26,7 @@ const Dashboard = () => {
   const cardContent1 = (
     <div className="card-content2">
       <p>Active</p>
-      <Switch className="switch" defaultChecked onChange={onChange} />
+      <div className="switch"><Switch className="switch" defaultChecked onChange={onChange} /></div>
     </div>
   );
 

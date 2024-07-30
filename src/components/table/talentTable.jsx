@@ -1,16 +1,23 @@
-
 import { Form, Input, InputNumber, Popconfirm, Table, Typography } from 'antd';
 import { useState } from 'react';
-
+import { Button } from 'antd';
+import { CheckOutlined, CloseOutlined } from '@ant-design/icons';
+import '../../styles/css/talents.scss'
 const originData = [];
 for (let i = 0; i < 100; i++) {
   originData.push({
     key: i.toString(),
     name: `Edward ${i}`,
-    age: 32,
-    address: `London Park no. ${i}`,
+    category: 'Singer',
+    subCategory: 'Pop', // Adding subCategory
+    status: i % 2 === 0 ? 'Active' : 'Inactive', // Setting status to 'Active' or 'Inactive'
+    reports: 203,
+    email: `edward${i}@example.com`,
+    image: `https://via.placeholder.com/40`, // Placeholder image URL
   });
 }
+
+
 
 const EditableCell = ({
   editing,
@@ -33,7 +40,7 @@ const EditableCell = ({
           }}
           rules={[
             {
-              required: true,
+              required: dataIndex !== 'image',
               message: `Please Input ${title}!`,
             },
           ]}
@@ -57,8 +64,12 @@ const TalentTable = () => {
   const edit = (record) => {
     form.setFieldsValue({
       name: '',
-      age: '',
-      address: '',
+      category: '',
+      subCategory: '',
+      status: '',
+      reports: '',
+      email: '',
+      image: '',
       ...record,
     });
     setEditingKey(record.key);
@@ -92,28 +103,71 @@ const TalentTable = () => {
     }
   };
 
+  const toggleStatus = (key) => {
+    const newData = data.map((item) => {
+      if (item.key === key) {
+        return { ...item, status: item.status === 'Active' ? 'Inactive' : 'Active' };
+      }
+      return item;
+    });
+    setData(newData);
+  };
+
   const columns = [
     {
       title: 'Name',
       dataIndex: 'name',
-      width: '25%',
-      editable: true,
-    },
-    {
-      title: 'Age',
-      dataIndex: 'age',
-      width: '15%',
-      editable: true,
-    },
-    {
-      title: 'Address',
-      dataIndex: 'address',
       width: '40%',
       editable: true,
+      render: (_, record) => (
+        <div className='table-image'>
+          <img src={record.image} alt={record.name} style={{ width: 40, height: 40, marginRight: 8 }} />
+          <div><div>{record.name}</div>
+          <div style={{color:'rgba(160, 174, 192, 1)'}}>{record.email}</div></div>
+        </div>
+      ),
     },
     {
-      title: 'Operation',
+      title: 'CATEGORY',
+      dataIndex: 'category',
+      width: '15%',
+      editable: true,
+      render: (text, record) => (
+        <div>
+          <div>{text}</div>
+          <div style={{ color: 'rgba(160, 174, 192, 1)' }}>{record.subCategory}</div>
+        </div>
+      ),
+    },
+    {
+      title: 'STATUS',
+      dataIndex: 'status',
+      width: '15%',
+      editable: true,
+      align: 'center',
+      render: (_, record) => (
+        <Button
+          type="primary"
+          shape="default"
+          // icon={record.status === 'Active' ? <CheckOutlined /> : <CloseOutlined />}
+          onClick={() => toggleStatus(record.key)}
+          style={{ backgroundColor: record.status === 'Active' ? 'rgba(1, 181, 116, 1)' : 'inherit', borderColor: record.status === 'Active' ? 'rgba(1, 181, 116, 1)' : 'white' }}
+        >
+          {record.status}
+        </Button>
+      ),
+    },
+    {
+      title: 'TOTAL REPORTS',
+      dataIndex: 'reports',
+      width: '15%',
+      editable: true,
+      align: 'center',
+    },
+    {
+      title: '',
       dataIndex: 'operation',
+      align: 'center',
       render: (_, record) => {
         const editable = isEditing(record);
         return editable ? (
@@ -122,6 +176,7 @@ const TalentTable = () => {
               onClick={() => save(record.key)}
               style={{
                 marginRight: 8,
+                
               }}
             >
               Save
@@ -131,7 +186,7 @@ const TalentTable = () => {
             </Popconfirm>
           </span>
         ) : (
-          <Typography.Link disabled={editingKey !== ''} onClick={() => edit(record)}>
+          <Typography.Link disabled={editingKey !== ''} onClick={() => edit(record)} style={{ color:'rgba(160, 174, 192, 1)'}}>
             Edit
           </Typography.Link>
         );
@@ -147,7 +202,7 @@ const TalentTable = () => {
       ...col,
       onCell: (record) => ({
         record,
-        inputType: col.dataIndex === 'age' ? 'number' : 'text',
+        inputType: col.dataIndex === 'reports' ? 'number' : 'text',
         dataIndex: col.dataIndex,
         title: col.title,
         editing: isEditing(record),

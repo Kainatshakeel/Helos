@@ -1,26 +1,82 @@
 @import 'mixins.scss';
 @import 'variables.scss';
 .talents-container{
-    margin-top: 64px;
+    margin-top: 84px;
     margin-left: 1rem;
+    background-color: #071436;
+    border-radius: 15px;
 }
 .talents-heading{
 @include cardslargetext()
 }
-.add, .filter{
-    display: flex;
-    gap: 5px;
-    align-items: center;
-    @include cardsmediumwhite()
+// Ensure specificity by using more specific selectors
+.talents-container .add,
+.talents-container .filter {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  @include cardsmediumwhite();
+  font-weight: 700 !important;
+  background-color: inherit;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: none;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  
+  &:hover,
+  &:focus,
+  &:active {
+    background-color: rgba(0, 117, 255, 1) !important;
+    border-color: rgba(0, 117, 255, 1) !important;
+    color: #fff !important;
+  }
+  
+  &:active {
+    background-color: rgba(0, 117, 255, 0.8) !important;
+    border-color: rgba(0, 117, 255, 0.8) !important;
+  }
 }
+
+// Dropdown button
+.talents-container .ant-dropdown-trigger {
+  &:hover,
+  &:focus {
+    color: #fff !important;
+    background-color: rgba(0, 117, 255, 1) !important;
+  }
+
+  &:active {
+    background-color: rgba(0, 117, 255, 0.8) !important;
+  }
+}
+
+// Dropdown menu items
+.talents-container .ant-dropdown-menu-item {
+  &:hover {
+    background-color: rgba(0, 117, 255, 0.2) !important;
+  }
+}
+.drop .ant-dropdown-menu{
+    background-color: black;
+    color: #fff;
+}
+
 .talent-content{
     display: flex;
     gap: 5rem;
     align-items: center;
+    margin-left: 2rem;
 }
 .items{ 
     display: flex;
     align-items: center;
     gap:2rem
     
+}
+.table{
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+.table-image{
+    display: flex;
 }
