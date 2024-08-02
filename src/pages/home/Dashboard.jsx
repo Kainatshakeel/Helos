@@ -37,10 +37,11 @@ const Dashboard = () => {
 Today's New Users
         </p>
         {" "}
+
         20
         <span className="percent">+5%</span>
       </div>
-      <div className='globe'> <FaFileAlt /></div>
+      <div className='globe'><FaGlobe /></div>
     </div>
   );
   const cardContent3 = (
@@ -53,7 +54,7 @@ New Reports
         +30
         <span className="percent2">-14%</span>
       </div>
-      <div className='globe'><FaGlobe /></div>
+      <div className='globe'> <FaFileAlt /></div>
     </div>
   );
   const cardContent4 = (
@@ -69,25 +70,25 @@ Coming Soon
     </div>
   );
 
-  const cardContent5 = (
-    <>
-      <div className="card-wrapper">
-        <div className="card-image-container">
-          <img src={imageCard} className="card-image" alt="Card" />
-        </div>
-        <div className="card-contentimg">
-          <div>
-            <p className="comp-name">Company Name</p>
-            <p className="glad">Glad to see you again!</p>
-          </div>
-          <div className="glad1">
-            <p>Tap to Explore</p>
-            <FaArrowRight />
-          </div>
-        </div>
-      </div>
-    </>
-  );
+  // const cardContent5 = (
+  //   <>
+  //     <div className="card-wrapper">
+  //       <div className="card-image-container">
+  //         <img src={imageCard} className="card-image" alt="Card" />
+  //       </div>
+  //       <div className="card-contentimg">
+  //         <div>
+  //           <p className="comp-name">Company Name</p>
+  //           <p className="glad">Glad to see you again!</p>
+  //         </div>
+  //         <div className="glad1">
+  //           <p>Tap to Explore</p>
+  //           <FaArrowRight />
+  //         </div>
+  //       </div>
+  //     </div>
+  //   </>
+  // );
 
   const subcard = (
     <div className="card-content5">
@@ -222,7 +223,7 @@ Coming Soon
                 gapDegree={120}
                 gapPosition="right"
                 strokeWidth={7}
-                width={140}
+                width={180}
                 className="progress-wr"
               />{" "}
             </div>
@@ -380,7 +381,7 @@ Coming Soon
    
    <div className="table-box">
       <div className="table-content">
-        <div> <h1 className="scans">Last Reports</h1>
+        <div> <h1 className="scans">Last Alerts</h1>
         <p className="last-rep">
           {" "}
           <span className="chartcon">
@@ -472,13 +473,24 @@ Coming Soon
         />
       </div>
       <div className="home-cards2">
-        <CardComponent
-          title={""}
-          className={"card2"}
-          // color={"#071436"}
-          height={340}
-          content={cardContent5}
-        />
+      <>
+      <div className="card-wrapper">
+        <div className="card-image-container">
+         {/* / <img src={imageCard} className="card-image" alt="Card" /> */}
+        </div>
+        <div className="card-contentimg">
+          <div>
+          <p className="glad">Welcome Back,</p>
+            <p className="comp-name">Company Name</p>
+            <p className="glad">Glad to see you again!</p>
+          </div>
+          <div className="glad1">
+            <p>Tap to Explore</p>
+            <FaArrowRight />
+          </div>
+        </div>
+      </div>
+    </>
         <CardComponent
           title={""}
           className={"card3"}

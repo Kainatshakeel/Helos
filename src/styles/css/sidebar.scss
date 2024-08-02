@@ -41,15 +41,7 @@
   // justify-content: center;
 }
 
-  .nav-icon {
-    font-size: 1rem; /* Adjust size as needed */
-    border-radius: 14px;
-    background-color: #1A1F37;
-  
-    padding: 0.6rem; /* Adjust padding to fit the rectangle */
-    margin: 0.2rem; /* Adjust margin as needed */
-  }
-
+ 
 
 .sidebar-heading {
   text-align: left;
@@ -112,14 +104,27 @@
   color: white;
   background: rgba(0, 0, 0, 0.02);
  
-  margin-left: .4rem;
-  margin-right: .4rem;
-  text-align: center;
+  // margin-left: .4rem;
+  // margin-right: .4rem;
+  // text-align: center;
 }
 
 
-
-
+.nav-item a:hover .nav-icon,
+.nav-item a.active-link .nav-icon {
+  background-color: #0653AF; /* Background color on hover and active state */
+  color: #ffffff; /* Icon color on hover and active state */
+}
+.mynav .nav-item a.active,
+.mynav .nav-item a.active-link {
+  color: white;
+  background:rgba(26, 31, 55, 1);
+  // padding-right: 1.8rem;
+  // padding-left: 1.8rem;
+  // margin-left: .4rem;
+  // margin-right: .4rem;
+  // text-align: center;
+}
 
 
 
@@ -141,7 +146,43 @@
   color: #ffffff;
   width: 4rem;
 
+}.nav-icon {
+  font-size: 1rem; /* Adjust size as needed */
+  border-radius: 14px;
+  stroke: #0653AF !important;
+  fill:rgba(26, 31, 55, 1) ;
+  background-color: #1A1F37; /* Default background color */
+  color: #0653AF ; /* Default icon color */
+  padding: 0.6rem; /* Adjust padding to fit the rectangle */
+  margin: 0.2rem; /* Adjust margin as needed */
+  transition: background-color 0.3s, color 0.3s;
 }
+
+.nav-item a.active-link .nav-icon {
+  background-color: #0653AF; /* Background color when active */
+  color: #ffffff; /* Icon color when active */
+  stroke: #0653AF !important;
+}
+
+.nav-item a:hover .nav-icon {
+  background-color: #0653AF; /* Background color on hover */
+  color: #ffffff; /* Icon color on hover */
+  stroke: #0653AF !important;
+}
+
+.nav-item a.active .nav-icon {
+  background-color: #0653AF; /* Active background color */
+  color: #ffffff !important; /* Active icon color */
+  stroke: #0653AF !important;
+}
+
+.custom-icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor; /* This will apply the color from .nav-icon */
+}
+
+
 .side-box1{
   display: flex;
 // justify-content: center;
@@ -177,18 +218,18 @@ margin-bottom: 3rem;
   
   width: 100%;
   margin:1rem;
-  margin-bottom: 3rem;
+  margin-bottom: 7rem;
 }
 .card-content{
   color: #ffffff;
 }
-:where(.css-dev-only-do-not-override-1uq9j6g).ant-card .ant-card-head{
+:where(.css-1uq9j6g).ant-card .ant-card-head{
   border-bottom: none;
 }
 .doc-button {
   width:100%;
   border-radius: 12px;
-  background: linear-gradient(74deg, #060B28 0%, #0A0E23 100%);
+  background:  linear-gradient(126.97deg, rgba(6, 11, 40, 0.74) 28.26%, rgba(10, 14, 35, 0.71) 91.2%);
  margin-top: .2rem;
   padding: 5px 8px;
   border: none; 

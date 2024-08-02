@@ -16,7 +16,7 @@ const Talents = () => {
         <div className='items'>
           <Button className='add'>
             <IoIosCube /> ADD NEW
-          </Button>
+          </Button> 
         
             <DropDown prefix={<IoFilterCircleOutline/>} className='ant-dropdown-trigger' />
          

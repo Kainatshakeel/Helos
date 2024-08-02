@@ -1,5 +1,5 @@
 html, body {
-    height: 100vh;
+    height: 100vh; 
     width: 100%;
     font-family: 'Ubuntu', sans-serif;
     background-image: url('../../assets/images/Background.png');
@@ -8,7 +8,9 @@ html, body {
     overflow-y: auto; /* Enable vertical scrolling */
     
   }
-  
+  .sidebar-layout{
+    margin-bottom: 100px;
+  }
   
   
   .site-layout-background {
@@ -19,7 +21,7 @@ html, body {
   .sidebar {
     background-color: rgba(8, 13, 40, 0.8); /* Use RGBA for transparency */
   
-    height: 100vh; /* Sidebar height */
+    // height: 100vh; /* Sidebar height */
   }
   
   /* Ant Design Layout */

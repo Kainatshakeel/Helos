@@ -5,18 +5,13 @@
   }
   
   .main-header {
-    position: fixed;
-    top: 0;
-    right: 0;
-   /* left:200px; */
-
     height: 64px;
-  
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;  /* Aligns the content to the right */
     align-items: center;
-  
-    z-index: 1000; 
+    padding: 0 20px; /* Optional: Add padding to the sides if needed */
+    
+   
   }
   .search{
    
@@ -28,6 +23,8 @@
   }
   .ant-input-affix-wrapper{
     box-shadow: none;
+    
+    border-radius: 15px;
       border-color:  rgba(113, 128, 150, 1);
 background-color:  rgba(113, 128, 150, 1);
   }
@@ -39,15 +36,19 @@ background-color:  rgba(113, 128, 150, 1);
       color: rgba(113, 128, 150, 1);
       
   padding-top: 1rem;
-  font-size: 12px;
+  font-size: 18px;
   font-weight: 400;
   }
+  .custom-input input::placeholder {
+    color: rgba(113, 128, 150, 1); // Replace with your desired color
+  }
+  
   
   .right-icons{
     color: rgba(113, 128, 150, 1);
-      
+    float: right;  
     padding-top: 1rem;
-    font-size: 12px;
+    font-size: 16px;
     font-weight: 400;
       display: flex;
       gap: 1rem;
@@ -63,10 +64,10 @@ background-color:  rgba(113, 128, 150, 1);
     justify-content: center;
     align-items: center;
     gap: 5px;
-    font-size: 12px;
+    font-size: 16px;
   }
   
-  :where(.css-dev-only-do-not-override-1uq9j6g).ant-input-affix-wrapper >input.ant-input, :where(.css-dev-only-do-not-override-1uq9j6g).ant-input-affix-wrapper >textarea.ant-input {
+  :where(.css-1uq9j6g).ant-input-affix-wrapper >input.ant-input, :where(.css-1uq9j6g).ant-input-affix-wrapper >textarea.ant-input {
     font-size: inherit;
     border: none;
     border-radius: 0;
@@ -138,6 +139,7 @@ background-color:  rgba(113, 128, 150, 1);
   
   .custom-input .ant-input {
     padding: 0.5rem;
+    color: white;
     border-radius: 20px;
    background-color: rgba(113, 128, 150, 1)
   }

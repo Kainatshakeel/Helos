@@ -121,7 +121,7 @@ const TalentTable = () => {
       editable: true,
       render: (_, record) => (
         <div className='table-image'>
-          <img src={record.image} alt={record.name} style={{ width: 40, height: 40, marginRight: 8 }} />
+          <img src={record.image} alt={record.name} style={{ width: 40, height: 40, marginRight: 8 , borderRadius:'15px'}} />
           <div><div>{record.name}</div>
           <div style={{color:'rgba(160, 174, 192, 1)'}}>{record.email}</div></div>
         </div>
@@ -134,8 +134,8 @@ const TalentTable = () => {
       editable: true,
       render: (text, record) => (
         <div>
-          <div>{text}</div>
-          <div style={{ color: 'rgba(160, 174, 192, 1)' }}>{record.subCategory}</div>
+          <div style={{ fontSize:'14px', fontWeight:'600', fontFamily:'Inter'}}>{text}</div>
+          <div style={{ color: 'rgba(160, 174, 192, 1)', }}>{record.subCategory}</div>
         </div>
       ),
     },
@@ -151,7 +151,7 @@ const TalentTable = () => {
           shape="default"
           // icon={record.status === 'Active' ? <CheckOutlined /> : <CloseOutlined />}
           onClick={() => toggleStatus(record.key)}
-          style={{ backgroundColor: record.status === 'Active' ? 'rgba(1, 181, 116, 1)' : 'inherit', borderColor: record.status === 'Active' ? 'rgba(1, 181, 116, 1)' : 'white' }}
+          style={{ borderRadius:'12px', backgroundColor: record.status === 'Active' ? 'rgba(1, 181, 116, 1)' : 'inherit', borderColor: record.status === 'Active' ? 'rgba(1, 181, 116, 1)' : 'white' }}
         >
           {record.status}
         </Button>
@@ -186,7 +186,7 @@ const TalentTable = () => {
             </Popconfirm>
           </span>
         ) : (
-          <Typography.Link disabled={editingKey !== ''} onClick={() => edit(record)} style={{ color:'rgba(160, 174, 192, 1)'}}>
+          <Typography.Link disabled={editingKey !== ''} onClick={() => edit(record)} style={{ color:'rgba(160, 174, 192, 1)' , fontSize:'14px', fontWeight:'400'}}>
             Edit
           </Typography.Link>
         );

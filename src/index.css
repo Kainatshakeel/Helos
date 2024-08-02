@@ -26,16 +26,18 @@
   
   }
   .table .ant-table-thead >tr>th {
-  background-color: #071436;
+  background-color: inherit;
   color: rgba(160, 174, 192, 1);
   border-bottom: 1px solid rgba(160, 174, 192, 0.5);
   }
-  :where(.css-dev-only-do-not-override-1uq9j6g).ant-table-wrapper .ant-table-thead >tr>th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before, :where(.css-dev-only-do-not-override-1uq9j6g).ant-table-wrapper .ant-table-thead >tr>td:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
-    background-color:#071436
-  }
-  .table .ant-table-thead >tr>td:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before {
-    background-color: #071436;
-  }
+ 
+ .table .ant-table-wrapper .ant-table-thead >tr>th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before{
+  background-color: inherit;
+ }
+ .table .ant-table-wrapper .ant-table-thead >tr>td:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before{
+  background-color: inherit;
+ }
+ 
   .table .ant-table-container table>thead>tr:first-child >*:first-child {
     border-start-start-radius: 0 !important;
    
@@ -52,7 +54,7 @@
   
   .table .ant-table {
     
-    background:#071436;
+    background:inherit;
   color: #ffffff;
   }
   .table .ant-pagination-item-active a {
@@ -88,4 +90,12 @@
 .table .ant-table-wrapper .ant-table.ant-table-bordered >.ant-table-container {
   border-inline-start:none;
   border-top: none;
+}
+.table .ant-pagination-item-active:hover a {
+  /* color: #ffffff; */
+  background-color: #ffffff;
+}
+.table .ant-pagination-item a:hover {
+  background-color: #ffffff;
+  border-radius: 8px;
 }

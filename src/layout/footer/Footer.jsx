@@ -7,7 +7,7 @@ const Footer = () => {
       
       <div>Helos AI, 2024</div>
       <div className="links">
-        <p> Link 1</p>
+        <p style={{paddingRight:'4rem'}}> Link 1</p>
           <p>Link 2</p>
             <p>Link 3</p>
           

@@ -26,11 +26,13 @@ const columns = [
     title: 'DATE',
     dataIndex: 'date',
     key: 'date',
+    align:'center'
   },
   {
     title: 'PLATFORMS',
     dataIndex: 'platforms',
     key: 'platforms',
+     align:'center'
   },
   {
     title: 'COMPLETION',
@@ -94,6 +96,6 @@ const data = [
   },
 ];
 
-const CustomTable = () => <Table columns={columns} dataSource={data} />;
+const CustomTable = () => <Table columns={columns} dataSource={data} pagination={false} />;
 
 export default CustomTable;

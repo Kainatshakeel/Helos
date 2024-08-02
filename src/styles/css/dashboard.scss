@@ -1,15 +1,16 @@
 @import 'mixins.scss';
 @import 'variables.scss';
 .dashboard{
-  margin-top: 64px;
+  // margin-top: 64px;
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  margin-left: 1rem;
 }
 .home-cards{
   display: flex;
   padding-top: 1.5rem;
-  margin-left: 1.5rem;
+  
   margin-right: 1rem;
   gap: 1rem;
   justify-content: space-between;
@@ -20,13 +21,13 @@
 .home-cards2{
   display: flex;
 
-  margin-left: 1.5rem;
+
   margin-right: 1rem;
   gap: 1rem;
   justify-content: space-between;}
 
 .dashboard .ant-card .ant-card-head {
-  
+  border-bottom: none !important;
   justify-content:space-between ;
   min-height: 0; 
   padding-top: 1rem !important;
@@ -101,22 +102,27 @@ background-color: rgba(6, 83, 175, 1);
   font-size: 28px;
   font-weight: 700;
 font-family: Inter;}
-
-.card-containerimg {
+.card-wrapper {
+  width: 43%;
   position: relative;
-  height: 340px; /* or any height you need */
-  overflow: hidden; /* Ensures the image doesn’t overflow */
+  height: 340px; /* Match the height of the image container */
 }
 
-.card-image {
+.card-image-container {
+  background-image: url('../../assets/images/card1.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; /* Center the image */
+  height: 100%; /* Fill the height of the wrapper */
+  width: 100%;
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
-  // object-fit: cover; /* Ensures the image covers the card */
-  z-index: 1; /* Makes sure the image is behind the content */
+  z-index: 1;
+  border-radius: 15px;
 }
+
+
 
 .card-contentimg {
   position: absolute;
@@ -129,14 +135,12 @@ font-family: Inter;}
   flex-direction: column;
   justify-content: space-between; /* Adjust as needed */
   padding: 16px; /* Adjust as needed */
-  z-index: 2; /* Makes sure the content is above the image */
+  z-index: 2;
 }
-.card2{
-  width: 43%;
-  padding: 0 !important;
-  box-shadow: none;
-  border-radius: 15px;
-}
+
+
+
+
 .card3{
   width: 31%;
 
@@ -353,9 +357,7 @@ margin-top: 1rem;
   font-family: Inter;
   font-size: 18px;
 }
-.areaChart{
- margin-left: 1.5rem; 
-}
+
 .home-charts{
   display: flex;
   gap: 1rem;
@@ -442,9 +444,7 @@ border-radius: 5px;
   align-items: center;
   @include cardsmediumtext()
 }
-.tablecard{
-  margin-left: 1.5rem;
-}
+
 .table-content{
   display: flex;
   justify-content: space-between;
@@ -454,7 +454,7 @@ border-radius: 5px;
 .last-cards{
 display: flex;
 gap: 1rem;
-margin-left: 1.5rem;
+
 margin-right: 1rem;
 }
 .alert{

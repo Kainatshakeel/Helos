@@ -1,10 +1,11 @@
 @import 'mixins.scss';
 @import 'variables.scss';
 .talents-container{
-    margin-top: 84px;
+    margin-top: 20px;
     margin-left: 1rem;
     background-color: #071436;
     border-radius: 15px;
+    margin-right: 1rem;
 }
 .talents-heading{
 @include cardslargetext()
@@ -15,11 +16,15 @@
   display: flex;
   gap: 5px;
   align-items: center;
-  @include cardsmediumwhite();
+  // @include cardsmediumwhite();
   font-weight: 700 !important;
+  font-family: Inter;
+  color: #fff;
+font-size: 10px;
+line-height: 15px;
   background-color: inherit;
   border-radius: 12px;
-  padding: 1.5rem;
+  width: 7rem;
   border: none;
   transition: background-color 0.3s, border-color 0.3s, color 0.3s;
   
@@ -74,9 +79,37 @@
     
 }
 .table{
-    border-radius: 10px;
-    padding: 1.5rem;
+  margin-top: 0;
+  padding-top: 0 !important;
+    border-radius: 15px;
+    padding: 1rem;
 }
 .table-image{
     display: flex;
+}
+:where(.css-1uq9j6g).ant-dropdown .ant-dropdown-menu, :where(.css-1uq9j6g).ant-dropdown-menu-submenu .ant-dropdown-menu {
+  background: #1A1F37;
+
+  color: #fff;
+}
+:where(.css-dev-only-do-not-override-1uq9j6g).ant-dropdown .ant-dropdown-menu, :where(.css-dev-only-do-not-override-1uq9j6g).ant-dropdown-menu-submenu .ant-dropdown-menu {
+  
+  background: #1A1F37;
+
+  color: #fff;
+}
+:where(.css-1uq9j6g).ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-item, :where(.css-1uq9j6g).ant-dropdown-menu-submenu .ant-dropdown-menu .ant-dropdown-menu-item, :where(.css-1uq9j6g).ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-submenu-title, :where(.css-dev-1uq9j6g).ant-dropdown-menu-submenu .ant-dropdown-menu .ant-dropdown-menu-submenu-title {
+  clear: both;
+  margin: 0;
+  padding: 5px 12px;
+  color:#fff;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 1.5714285714285714;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 4px;
+}
+:where(.css-1uq9j6g).ant-switch {
+  background-color: #CACCDC;
 }

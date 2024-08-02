@@ -14,7 +14,7 @@ const AppLayout = ({ children }) => {
         <Layout.Sider
           theme="light"
           width={220}
-          style={{ height: "100%", left: 0, background: "transparent" }}
+          style={{ height: "80%", left: 0, background: "transparent" }}
           className="sidebar-layout"
         >
           <Sidebar />

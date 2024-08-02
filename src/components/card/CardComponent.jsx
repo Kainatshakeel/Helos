@@ -9,9 +9,11 @@ const CardComponent = ({ title, color, content, className, height }) => {
       size='small'
         title={title}
         bordered={false}
+        
         style={{
           
           backgroundColor: color,
+borderRadius:20,
           height:height,
           
         }}

@@ -27,16 +27,18 @@ const ApexChart = () => {
         type: 'gradient',
         gradient: {
           shade: 'light',
-          type: 'horizontal',
+          type: 'horizontal', // or 'vertical' depending on the desired gradient direction
           shadeIntensity: 1,
-          gradientToColors: ['#0075FF'],
+          gradientToColors: ['#2CD9FF'], // End color of the gradient
           inverseColors: false,
           opacityFrom: 0.36,
           opacityTo: 0,
-          stops: [0, 100]
+          stops: [0, 36, 100], // Adjust these stops to match your gradient transitions
+          colors: ['#2CD9FF', '#2CD9FF', '#2CD9FF'] // All colors are the same
         }
       }
     }
+    
   ]);
   
   const [options] = useState({
