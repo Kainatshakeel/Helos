@@ -446,28 +446,28 @@ Coming Soon
         <CardComponent
           title={"Protection Status"}
           className={"card1"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={80}
           content={cardContent1}
         />
         <CardComponent
           title={""}
           className={"card1"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={80}
           content={cardContent2}
         />
         <CardComponent
           title={""}
           className={"card1"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={80}
           content={cardContent3}
         />
         <CardComponent
           title={""}
           className={"card1"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={80}
           content={cardContent4}
         />
@@ -494,14 +494,14 @@ Coming Soon
         <CardComponent
           title={""}
           className={"card3"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={340}
           content={cardContent6}
         />
         <CardComponent
           title={""}
           className={"card4"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={340}
           content={cardContent7}
         />
@@ -511,7 +511,7 @@ Coming Soon
           <CardComponent
             title={""}
             className={"car"}
-            color={"#071436"}
+            color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
             height={430}
             content={areachart}
           />
@@ -520,7 +520,7 @@ Coming Soon
           <CardComponent
             title={""}
             className={"bar"}
-            color={"#071436"}
+            color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
             height={430}
             content={barchart}
           />
@@ -531,7 +531,7 @@ Coming Soon
         <CardComponent
           title={""}
           className={"tabs"}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={500}
           content={tablecard}
         />
@@ -540,7 +540,7 @@ Coming Soon
         <CardComponent
           title={""}
           className={""}
-          color={"#071436"}
+          color={"linear-gradient(to right, rgba(6, 11, 40, 0.94) 0%, rgba(10, 14, 35, 0.49) 100%)"}
           height={500}
           content={notifycard}
         />

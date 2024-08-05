@@ -1,0 +1,39 @@
+.custom-date-picker {
+    .ant-picker {
+      background-color: #1A1F37 !important;
+      border: none !important;
+      color: white !important;
+  display: flex;
+      .ant-picker-input {
+        color: white !important;
+      }
+  
+      .ant-picker-suffix {
+        color: yellow !important; // Change selector icon color to yellow
+      }
+  
+      .ant-picker-panel-container {
+        background-color: #1A1F37 !important;
+      }
+  
+      .ant-picker-cell-inner {
+        color: white !important;
+  
+        &:hover {
+          background-color: #1A1F37 !important;
+        }
+      }
+    }
+  }
+//   .card1 {
+//     position: relative; // Ensure card is positioned relative to its children
+//     overflow: hidden; // Prevent dropdown from overflowing
+//   }
+  
+//   .custom-dropdown {
+//     position: absolute; // Position dropdown absolutely relative to card
+//     z-index: 1000; // Ensure dropdown is above other elements
+//     top: 100%; // Position below the select
+//     left: 0; // Align with select
+//   }
+    

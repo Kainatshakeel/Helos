@@ -6,6 +6,7 @@
 
 }
 @mixin cardslargetext() {
+    font-family: Inter;
     color:#ffffff;
     font-weight: 700;
     font-size: 18px;
@@ -22,7 +23,7 @@
 
 @mixin cardsmediumwhite(){
     color:#ffffff;
-    font-weight: 400;
+    font-weight: 600;
     font-size: 14px;
     font-family: Inter; 
 }

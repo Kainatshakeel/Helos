@@ -2,7 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 import AppLayout from "../layout/Layout";
 import Dashboard from "../pages/home/Dashboard";
 import Talents from "../pages/talent/Talents";
-import Reports from "../pages/reports/Reports";
+import Reports from "../pages/reports/reportsCompanyLevel";
 
 const router = createBrowserRouter([
   {

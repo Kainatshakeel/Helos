@@ -1,0 +1,78 @@
+@import 'mixins.scss';
+@import 'variables.scss';
+
+.generations-container {
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    width: 100%; /* Adjust the width as per your requirement */
+    margin: 0 auto;
+}
+  
+.generations-list {
+    margin-top: 20px;
+}
+  
+.generation-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+  
+.generation-details {
+    display: flex;
+    flex-direction: column;
+}
+  
+.date, .id, .status {
+    margin: 0;
+}
+.date {
+    @include cardsmediumwhite();
+}
+.id {
+    color: #A0AEC0;
+    font-size: 12px;
+    font-weight: 400;
+    font-family: Plus Jakarta Display;
+}
+.status {
+    @include cardsmalltext();
+}
+.gen {
+    font-size: $mediumtext;
+    font-weight: 600;
+    font-family: Inter;
+    color: white;
+}
+
+    .pagination-container {
+        margin-top: 20px;
+        display: flex;
+        justify-content: flex-end; /* Aligns pagination to the right end */
+    }
+.calicon .ant-btn-default{
+background:none !important;
+border: none;
+
+
+}
+.calicon .ant-btn {
+    font-size: 20px;
+    height: 0;
+    border-radius: 0;
+    border: none;
+    color:#4b525f;
+    fill: rgb(240, 246, 246) !important;
+   
+}
+.generation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.calicon{
+    
+}

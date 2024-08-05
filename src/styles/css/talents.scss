@@ -2,10 +2,11 @@
 @import 'variables.scss';
 .talents-container{
     margin-top: 20px;
-    margin-left: 1rem;
-    background-color: #071436;
-    border-radius: 15px;
-    margin-right: 1rem;
+   
+}
+.talCard{
+  margin-left: 1rem;
+margin-right: 1rem;
 }
 .talents-heading{
 @include cardslargetext()
