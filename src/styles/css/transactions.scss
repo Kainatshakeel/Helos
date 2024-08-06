@@ -1,0 +1,58 @@
+
+@import 'mixins.scss';
+@import 'variables.scss';
+.transaction-container {
+    position: relative;
+    padding: 20px;
+  }
+  
+  .trans-pagination {
+    
+    gap: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+ .calnd{
+    display: flex;
+    gap:5px
+ }
+  .trans-pagination .ant-btn-default{
+    background:none;
+    border: none;
+    color:#A0AEC0
+  }
+  .pagination-btn {
+    margin-left: 5px;
+  }
+.fee{
+    @include  cardsmalltext();
+}
+.neww{
+    @include  cardsmalltext();
+    margin-top: 1rem;
+}
+  .transaction-list{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between
+  }
+  
+  .generation-item {
+    /* Existing styles */
+  }
+  
+  .generation-details {
+    /* Existing styles */
+  }
+  
+  .status {
+  
+  }
+  .helo{
+    @include cardsmediumwhite()
+  }
+  .timer{
+    @include  cardsmediumtext();
+  }

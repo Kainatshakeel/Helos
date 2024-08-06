@@ -1,0 +1,326 @@
+
+
+@import 'mixins.scss';
+@import 'variables.scss';
+
+
+.master-card {
+   
+    width: 30px; /* Adjust as needed */
+    height: 30px; /* Adjust as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+
+  
+.reports-screen{
+    margin-top: 20px;
+    margin-left: 1rem;
+   
+}
+.reports-page{
+  display: flex;
+  gap: 1rem;
+   
+}
+
+
+.drake {
+ width: 50%;
+    position: relative;
+    height: 240px; /* Match the height of the image container */
+  }
+  
+.crnumber{
+    font-size: 24px;
+    font-family: Plus Jakarta Display;
+    font-weight: 700;
+    color: #fff;
+}
+.master-card-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.valid, .cvv{
+    display: flex;
+    flex-direction: column;
+  gap: 1rem;
+
+    text-align: start;
+    line-height: 1px;
+    padding-bottom: 2rem; 
+}
+  .drake-reports-image-container {
+    background-image: url('../../assets/images/card2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; /* Center the image */
+    height: 100%; /* Fill the height of the wrapper */
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    border-radius: 15px;
+  }
+ 
+  
+  
+  .drake-contentimg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: white; /* or any color that contrasts with your image */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Adjust as needed */
+    padding: 16px; /* Adjust as needed */
+    z-index: 2;
+  }
+  .left-reports{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    width: 60%;
+  }
+  .drake-reports{
+    display: flex;
+    gap: 1rem;
+   
+  }
+  .bill{
+    @include cardsmediumwhite();
+  }
+.avail{
+    color: #E9EDF7;
+}
+  .repicon{
+   width: 50px;
+   height: 50px;
+    padding: 16px;
+   align-items: center;
+    border-radius: 40px;
+    background-color: #0D2F5E;
+ 
+  }
+  .crbill{
+    display: flex;
+    flex-direction: column;
+    
+  }
+  .number{
+    font-size: 34px;
+    font-family: Inter;
+    font-weight: 700;
+  }
+  .dr{
+  @include  cardslargetext()
+  }
+  .over{
+    font-size: $xsmalltext;
+    font-weight: 600px;
+    font-family:Plus Jakarta Display;
+    display: flex;
+    gap: 2rem;
+  }
+.rep{
+  margin-top: 1rem;
+  font-size: 10px;
+  font-family: 
+  Plus Jakarta Display;
+  font-weight: 400;
+  color: #A0AEC0;
+}
+.tody{
+  font-size: 14px;
+  font-family: 
+  Plus Jakarta Display;
+  font-weight: 400;
+  color: #A0AEC0; 
+}
+.view{
+  font-weight: 700;
+ @include cardsmediumwhite()
+}
+.calenCard{
+  margin-top: .5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.repcardcon{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.repcard{
+  width: 50%;
+}
+.right-reports{
+  width: 40%;
+  margin-right: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.lastest{
+ @include cardslargetext()
+}
+ .repdate{  
+ 
+  // @include cardsmediumwhite();
+  font-weight: 700 !important;
+  font-family: Inter;
+  color: #fff;
+font-size: 10px;
+line-height: 15px;
+background-color: rgba(0, 117, 255, 1) !important;
+  border-radius: 12px;
+
+  border: none;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+.invoice-right{
+    display: flex;
+    gap: 1rem;
+    align-items: center;   
+}
+.invoice-heading{
+  @include  cardslargetext();
+}
+.invoiced{
+    margin-top: 1rem;
+    margin-left: 5px;
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-between;
+}
+.lreports{
+  margin-top: 10px;
+  margin-left: 10px;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.report-btns{
+  display: flex;
+  gap: 1rem;
+
+  align-items: center;
+}
+.pagination .ant-btn-default{
+  background:none;
+  border: none;
+  color:#A0AEC0
+}
+.page{
+  color:#A0AEC0
+}
+.lrsubcard{
+  margin-top: 1rem;
+  
+
+}
+.pdf{
+ @include cardsmalltext()
+}
+.repview{
+  display: flex;
+  gap:1.5rem
+}
+.adikol{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+.subcards{
+  @include cardsmediumwhite()
+}
+.bill-info{
+  margin-top: 5px;
+  line-height: 18px;
+  @include cardsmalltext()
+}
+.sub-container{
+  margin: 8px;
+}
+.pdficon{
+  color: #fff;
+}
+.pdfview{
+  @include cardsmalltext() 
+}
+.pdf{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.delete{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: #F53C2B;
+    font-size: $xssmalltext;
+    font-weight: 400;
+
+}
+.ant-card .ant-card-head {
+  border-bottom: none !important;
+  justify-content:space-between ;
+  min-height: 0; 
+  padding-top: 1rem !important;
+   padding: 0 20px;
+   @include cardsmalltext ();
+}
+.pay-method{
+    @include  cardslargetext();
+    padding-left: 10px;
+}
+.payment-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    margin-right: 10px;
+}
+.pay-input{
+   margin-top: 1.5rem;
+    // margin-left: 1rem;
+    width: 100%;
+    border-radius: 20px !important;
+    border: 2px solid;
+  border-image-source: radial-gradient(circle, #FFFFFF 0%, rgba(255, 255, 255, 0) 100%);
+  border-image-slice: 1;
+    padding: 1rem 1rem;
+    background: linear-gradient(117.45deg, rgba(255, 255, 255, 0) -3.91%, rgba(255, 255, 255, 0.039) 75.27%);
+    // font-size: 14px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+.master-c{
+    display: flex;
+    gap: 1rem; 
+}
+.payment-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+
+
+
+
+
+
+

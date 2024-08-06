@@ -170,7 +170,7 @@ const ReportsChart = () => {
   return (
     <div style={{ 
         background: 'linear-gradient(126.97deg, rgba(6, 11, 38, 0.74) 28.26%, rgba(26, 31, 55, 0.5) 91.2%)', 
-        borderRadius: '10px', 
+        borderRadius: '20px', 
         padding: '1rem', 
         color: 'white', 
         display: 'flex', 

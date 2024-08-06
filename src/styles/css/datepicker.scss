@@ -1,39 +1,65 @@
-.custom-date-picker {
-    .ant-picker {
-      background-color: #1A1F37 !important;
-      border: none !important;
-      color: white !important;
+
+.custom-date-picker-modal {
+  position: absolute; /* Position relative to the parent */
+  top: 100%; /* Position below the button */
+  left: 0;
+  height: 500px;
+ 
+  width: 100%; /* Adjust the width if needed */
+  max-width: 350px; /* Set a max width */
+  margin-top: 5px; /* Add space above */
+  background-color: #1A1F37;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional for shadow effect */
+  z-index: 1000; /* Ensure it appears above other content */
+}
+
+
+.custom-date-picker-content {
+  padding: 20px;
   display: flex;
-      .ant-picker-input {
-        color: white !important;
-      }
-  
-      .ant-picker-suffix {
-        color: yellow !important; // Change selector icon color to yellow
-      }
-  
-      .ant-picker-panel-container {
-        background-color: #1A1F37 !important;
-      }
-  
-      .ant-picker-cell-inner {
-        color: white !important;
-  
-        &:hover {
-          background-color: #1A1F37 !important;
-        }
-      }
-    }
-  }
-//   .card1 {
-//     position: relative; // Ensure card is positioned relative to its children
-//     overflow: hidden; // Prevent dropdown from overflowing
-//   }
-  
-//   .custom-dropdown {
-//     position: absolute; // Position dropdown absolutely relative to card
-//     z-index: 1000; // Ensure dropdown is above other elements
-//     top: 100%; // Position below the select
-//     left: 0; // Align with select
-//   }
-    
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.custom-date-picker {
+  width: 100%;
+}
+
+.custom-date-picker .ant-picker {
+  background-color: #1e1e2d;
+  border: none;
+  color: #fff;
+}
+
+.custom-date-picker .ant-picker-input > input {
+  color: #fff;
+  background-color: #272A37;
+}
+
+.custom-date-picker-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.custom-date-picker-footer .ant-btn {
+  color: #fff;
+  border: none;
+  margin-bottom: 0 !important;
+}
+
+.custom-date-picker-footer .ant-btn:hover {
+  background-color: #e8e8ea;
+}
+
+.canceled {
+  background-color: #272A37;
+  padding: 1rem;
+  margin-bottom: 0 !important;
+}
+
+.choose-date {
+ 
+  margin-bottom: 0;
+}

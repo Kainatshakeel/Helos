@@ -1,7 +1,7 @@
 import CardComponent from "../../components/card/CardComponent";
 import ReportChart from "../../components/reportchart/ReportChart";
 import "../../styles/css/reports.scss";
-import calendar from "../../assets/images/Vector.svg";
+import calendar from "../../assets/images/outline.jpg";
 import GenerationsList from "../../components/list/Generationslist";
 import { LeftOutlined, RightOutlined } from '@ant-design/icons';
 import { FaFileAlt } from "react-icons/fa";
@@ -20,7 +20,7 @@ const Reports = () => {
         <div className="calenCard">
           <div className="repcardcon">
             <div className="repicon">
-              <img src={calendar} className="repimg" /></div>
+              <img src={calendar} /></div>
            
             <p className="tody">Today, 16:36</p> </div>
           

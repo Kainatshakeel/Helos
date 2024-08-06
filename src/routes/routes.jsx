@@ -3,6 +3,7 @@ import AppLayout from "../layout/Layout";
 import Dashboard from "../pages/home/Dashboard";
 import Talents from "../pages/talent/Talents";
 import Reports from "../pages/reports/reportsCompanyLevel";
+import Billing from "../pages/billing/Billing";
 
 const router = createBrowserRouter([
   {
@@ -26,6 +27,14 @@ const router = createBrowserRouter([
     element: (
       <AppLayout>
         <Reports/>
+      </AppLayout>
+    ),
+  },
+  {
+    path: "/billing",
+    element: (
+      <AppLayout>
+        <Billing/>
       </AppLayout>
     ),
   },

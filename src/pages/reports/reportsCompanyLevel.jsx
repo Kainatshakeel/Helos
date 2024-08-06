@@ -12,9 +12,17 @@ import Platform from "../../components/reportselector/platformSelector";
 import CustomDatePicker from "../../components/datepicker/datePicker";
 
 const Reports = () => {
-  
-    const [datePickerVisible, setDatePickerVisible] = useState(false); // State for date picker visibility
+    const [selectedDate, setSelectedDate] = useState(null);
+    const [isDatePickerVisible, setIsDatePickerVisible] = useState(false);
     const cardItems = new Array(4).fill(null);
+    const handleDatePickerClose = () => {
+        setIsDatePickerVisible(false);
+      };
+    
+      const handleDateChange = (date) => {
+        setSelectedDate(date);
+        setIsDatePickerVisible(false); // Close the modal after selecting a date
+      };
 
     const reportcard = (
         <div>
@@ -63,51 +71,56 @@ const Reports = () => {
 
     const latestRep = (
         <div className="lrcard">
-            <div className="lreports">
-                <h1 className="lastest">Latest Reports</h1>
-                <div className="report-btns">
-                    <Dropdown
-                        overlay={
-                            <Menu>
-                                <Menu.Item>
-                                    <Platform />
-                                </Menu.Item>
-                            </Menu>
-                        }
-                        trigger={['click']}
-                    >
-                        <Button className='platform'>PLATFORM</Button>
-                    </Dropdown>
-                    <Popover
-                        content={<CustomDatePicker />}
-                        trigger="click"
-                        visible={datePickerVisible}
-                        onClick={() => setDatePickerVisible(!datePickerVisible)}
-                        onVisibleChange={(visible) => setDatePickerVisible(visible)}
-                    >
-                        <Button className='repdate'>DATE</Button>
-                    </Popover>
-                    <div className="pagination">
-                        <span className="page">1-4 of 250</span>
-                        <Button className="pagination-btn" icon={<LeftOutlined />} />
-                        <Button className="pagination-btn" icon={<RightOutlined />} />
-                    </div>
-                </div>
+          <div className="lreports">
+            <h1 className="lastest">Latest Reports</h1>
+            <div className="report-btns" style={{ position: 'relative' }}> {/* Add position relative here */}
+              <Dropdown
+                overlay={
+                  <Menu>
+                    <Menu.Item>
+                      <Platform />
+                    </Menu.Item>
+                  </Menu>
+                }
+                trigger={['click']}
+              >
+                <Button className='platform'>PLATFORM</Button>
+              </Dropdown>
+              <Button
+                className='repdate'
+                onClick={() => setIsDatePickerVisible(!isDatePickerVisible)}
+              >
+                DATE
+              </Button>
+              {isDatePickerVisible && (
+                <CustomDatePicker
+                  onClose={handleDatePickerClose}
+                  onDateChange={handleDateChange}
+                />
+              )}
+              <div className="pagination">
+                <span className="page">1-4 of 250</span>
+                <Button className="pagination-btn" icon={<LeftOutlined />} />
+                <Button className="pagination-btn" icon={<RightOutlined />} />
+              </div>
             </div>
-            <div>
-                {cardItems.map((_, index) => (
-                    <CardComponent
-                        key={index}
-                        title={""}
-                        className={"lrsubcard"}
-                        color={"linear-gradient(127.09deg, rgba(24, 29, 60, 0.94) 19.41%, rgba(4, 22, 110, 0.49) 76.65%)"}
-                        height={100}
-                        content={lrsubcard}
-                    />
-                ))}
-            </div>
+          </div>
+          <div>
+            {cardItems.map((_, index) => (
+              <CardComponent
+                key={index}
+                title={""}
+                className={"lrsubcard"}
+                color={"linear-gradient(127.09deg, rgba(24, 29, 60, 0.94) 19.41%, rgba(4, 22, 110, 0.49) 76.65%)"}
+                height={100}
+                content={lrsubcard}
+              />
+            ))}
+          </div>
         </div>
-    );
+      );
+      
+      
 
     return (
         <div className="reports-screen">
