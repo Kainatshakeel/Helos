@@ -16,6 +16,7 @@
   
  .calnd{
     display: flex;
+    align-items: center;
     gap:5px
  }
   .trans-pagination .ant-btn-default{
@@ -46,6 +47,11 @@
   .generation-details {
     /* Existing styles */
   }
+  .as{
+    color: #A0AEC0;
+    fill: #01B574
+
+  }
   
   .status {
   
@@ -55,4 +61,21 @@
   }
   .timer{
     @include  cardsmediumtext();
+  }
+  .monthly{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .arrow{
+    font-size: 2.5rem;
+    color: #01B574;
+  }
+  .error{
+    font-size: 2.5rem;
+    color: #A0AEC0;
+  }
+  .down{
+    font-size: 2.5rem;
+    color: #E31A1A;
   }

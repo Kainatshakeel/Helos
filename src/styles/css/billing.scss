@@ -317,6 +317,53 @@ background-color: rgba(0, 117, 255, 1) !important;
     gap: 1.5rem;
 }
 
+.custom-modal .ant-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.custom-modal .ant-modal-content {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 800px;
+  height: 800px !important;
+  height: auto;
+  border-radius: 20px !important;
+  
+  background: linear-gradient(127.09deg, rgba(6, 11, 40, 0.99) 19.41%, rgba(10, 14, 35, 0.9) 80.65%);
+
+}
+
+
+
+.custom-modal .ant-modal-close {
+  position: absolute;
+  top: 16px;
+ color: #A0AEC0;
+}
+
+.custom-modal .ant-modal-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+
+}
+
+.modal-container {
+  height: 750px;
+  width: 350px; /* Set the width of the container */
+  padding: 10px;
+  background: (22, 22, 22, 0.2);
+border: 1px solid rgba(76, 76, 76, 1);
+  border-radius: 8px;
+
+}
+
 
 
 
