@@ -11,8 +11,8 @@ background-color: rgba(22, 22, 22, 0.2) !important;
 border-color: rgba(76, 76, 76, 1);
 
 }
-.ant-form-item {
-    margin-bottom: 20px !important;
+.credit-card-container .ant-form-item {
+    margin-bottom: 24px !important;
 }
 .credit-card-container .ant-input{
     padding: 5px;
@@ -46,7 +46,7 @@ border-color: rgba(76, 76, 76, 1);
 background-color: white !important;}
 .sub{
     width: 100%;
-    padding: 1.5rem;
+    padding: 1rem;
     font-size: 16px;
     font-weight: 500;
     color: rgba(0, 0, 0, 1);
@@ -54,7 +54,7 @@ background-color: white !important;}
 .sel-item .ant-select-single .ant-select-selector {
     color:  rgb(233, 235, 239) !important;
     background-color: rgba(22, 22, 22, 0.2) !important;
-padding: 1.2rem;
+padding: 1rem;
     border-color: rgba(76, 76, 76, 1);
     width: 100%;
 }

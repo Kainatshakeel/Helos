@@ -1,5 +1,5 @@
 import { Form, Input, Select, Button } from 'antd';
-import '../../styles/css/addCard.scss';
+import '../../styles/css/billinginfo.scss';
 
 
 const { Option } = Select;
@@ -12,6 +12,7 @@ const countries = [
   { code: 'IN', name: 'India' },
   // Add more countries here
 ];
+
 
 
 const BillingInformation = () => {
@@ -32,7 +33,7 @@ const BillingInformation = () => {
 
   return (
     <>
-      <div className='credit-card-container'>
+      <div className='billing-card-container'>
         <h1 style={{ color: 'white', fontSize: '18px', fontWeight: '600', paddingLeft:'1rem' }}>
         Billing address
         </h1>

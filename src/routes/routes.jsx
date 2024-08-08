@@ -4,6 +4,7 @@ import Dashboard from "../pages/home/Dashboard";
 import Talents from "../pages/talent/Talents";
 import Reports from "../pages/reports/reportsCompanyLevel";
 import Billing from "../pages/billing/Billing";
+import Profile from "../pages/profile/Profile";
 
 const router = createBrowserRouter([
   {
@@ -35,6 +36,14 @@ const router = createBrowserRouter([
     element: (
       <AppLayout>
         <Billing/>
+      </AppLayout>
+    ),
+  },
+  {
+    path: "/profile",
+    element: (
+      <AppLayout>
+        <Profile/>
       </AppLayout>
     ),
   },

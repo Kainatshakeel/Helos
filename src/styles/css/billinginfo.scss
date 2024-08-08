@@ -1,0 +1,68 @@
+
+.billing-card-container .ant-form-item-label >label {
+    color: white !important;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: Inter;
+}
+.billing-card-container .ant-input-outlined {
+background-color: rgba(22, 22, 22, 0.2) !important;
+
+border-color: rgba(76, 76, 76, 1);
+
+
+}
+.billing-card-container .ant-form-item {
+    margin-bottom: 12px !important;
+}
+.billing-card-container .ant-input{
+    padding: 5px;
+}
+
+.billing-card-container .ant-input::placeholder {
+    color: rgba(113, 128, 150, 1); // Replace with your desired color
+    
+
+}
+.payment{
+    margin-top: 1rem;
+    border: 1px dashed rgba(76, 76, 76, 1);
+    color:white;
+    padding: .8rem .6rem ;
+    line-height: 20px;
+    display: flex;
+   gap: 1.5rem;
+}
+.pays-method{
+    display: flex; 
+    gap: 10px;  
+}
+.pay{
+    width: 4rem;
+}
+.billing-card-container .ant-select-selection-search-input {
+    background-color: aqua !important;}
+  
+.ant-select-dropdown {
+background-color: white !important;}
+.sub{
+    width: 100%;
+    padding: 1rem;
+    font-size: 16px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 1);
+}
+.sel-item .ant-select-single .ant-select-selector {
+    color:  rgb(233, 235, 239) !important;
+    background-color: rgba(22, 22, 22, 0.2) !important;
+padding: 1rem;
+    border-color: rgba(76, 76, 76, 1);
+    width: 100%;
+}
+
+
+    // :where(.css-dev-only-do-not-override-1uq9j6g).ant-select-outlined:not(.ant-select-customize-input) .ant-select-selector {
+    //     border: 1px solid #d9d9d9;
+    //     background: #ffffff;
+    // }
+    

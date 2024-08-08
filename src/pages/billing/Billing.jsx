@@ -129,9 +129,10 @@ const Billing = () => {
                 footer={null}
                 maskStyle={{ backgroundColor: 'rgba(42, 70, 170, 0.4)' }}
                 centered
-                className="custom-modal"
+                className="billing-custom-modal"
             >
-                <div className="modal-container">
+
+                <div className="billing-modal-container">
                     <BillingInformation />
                 </div>
             </Modal>

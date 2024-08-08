@@ -325,18 +325,21 @@ background-color: rgba(0, 117, 255, 1) !important;
 }
 
 .custom-modal .ant-modal-content {
+  background-image: url('../../assets/images/Billing\ Information.png');
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   position: absolute;
   width: 800px;
-  height: 800px !important;
+  height: 600px !important;
   height: auto;
   border-radius: 20px !important;
+  border: none !important;
   
-  background: linear-gradient(127.09deg, rgba(6, 11, 40, 0.99) 19.41%, rgba(10, 14, 35, 0.9) 80.65%);
+  // background: linear-gradient(127.09deg, rgba(6, 11, 40, 0.99) 19.41%, rgba(10, 14, 35, 0.9) 80.65%);
 
 }
+
 
 
 
@@ -350,18 +353,63 @@ background-color: rgba(0, 117, 255, 1) !important;
   display: flex;
   justify-content: center;
   align-items: center;
- 
-
 }
 
 .modal-container {
-  height: 750px;
+  
+  height: 550px;
   width: 350px; /* Set the width of the container */
   padding: 10px;
   background: (22, 22, 22, 0.2);
 border: 1px solid rgba(76, 76, 76, 1);
   border-radius: 8px;
 
+}
+
+.billing-modal-container {
+  height: 650px;
+  width: 350px; /* Set the width of the container */
+  padding: 10px;
+  background: (22, 22, 22, 0.2);
+border: 1px solid rgba(76, 76, 76, 1);
+  border-radius: 8px;
+
+}
+
+.billing-custom-modal .ant-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.billing-custom-modal .ant-modal-content {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  width: 800px;
+  height: 680px !important;
+  height: auto;
+  border-radius: 20px !important;
+  background-image: url('../../assets/images/Billing\ Information.png');
+  // background: linear-gradient(127.09deg, rgba(6, 11, 40, 0.99) 19.41%, rgba(10, 14, 35, 0.9) 80.65%);
+
+}
+
+
+
+
+.billing-custom-modal .ant-modal-close {
+  position: absolute;
+  top: 16px;
+ color: #A0AEC0;
+}
+
+.billing-custom-modal .ant-modal-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
